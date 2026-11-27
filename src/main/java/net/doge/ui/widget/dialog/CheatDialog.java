@@ -54,6 +54,9 @@ public class CheatDialog extends GDialog {
                 case "dstep":
                     ui.updateItemAmountAndView(ItemData.DELUXE_STEP, num);
                     break;
+                case "coin":
+                    DataStorage.add(StorageKey.COIN_NUM, num);
+                    break;
                 case "acoin":
                     DataStorage.add(StorageKey.ADVANCED_COIN_NUM, num);
                     break;

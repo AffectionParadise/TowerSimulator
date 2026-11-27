@@ -51,6 +51,8 @@ public enum IconKey {
     PLAY_TREASURE("PlayTreasure"),
     // 沧山密藏
     WEATHERED_TREASURE("WeatheredTreasure"),
+    // 幻夜密藏
+    NIGHT_TREASURE("NightTreasure"),
     // 蘑菇金库
     MR_TREASURE("MRTreasure"),
     // 翻倍
@@ -132,6 +134,7 @@ public enum IconKey {
     BASIC_BOX_S("BasicBoxS"),
     BASIC_BOX_P("BasicBoxP"),
     BASIC_BOX_W("BasicBoxW"),
+    BASIC_BOX_N("BasicBoxN"),
     // 大盒子
     REGULAR_BOX("RegularBox"),
     REGULAR_BOX_2("RegularBox2"),
@@ -140,6 +143,7 @@ public enum IconKey {
     REGULAR_BOX_S("RegularBoxS"),
     REGULAR_BOX_P("RegularBoxP"),
     REGULAR_BOX_W("RegularBoxW"),
+    REGULAR_BOX_N("RegularBoxN"),
     // 大礼物宝盒
     RANDOM_GIFT_GROUP("RandomGiftGroup"),
     // 全屏
@@ -150,6 +154,7 @@ public enum IconKey {
     ADVANCED_BOX_S("AdvancedBoxS"),
     ADVANCED_BOX_P("AdvancedBoxP"),
     ADVANCED_BOX_W("AdvancedBoxW"),
+    ADVANCED_BOX_N("AdvancedBoxN"),
     ADVANCED_BOX_F("AdvancedBoxF"),
     // 辉煌
     DELUXE_BOX("DeluxeBox"),
@@ -157,6 +162,7 @@ public enum IconKey {
     DELUXE_BOX_S("DeluxeBoxS"),
     DELUXE_BOX_P("DeluxeBoxP"),
     DELUXE_BOX_W("DeluxeBoxW"),
+    DELUXE_BOX_N("DeluxeBoxN"),
     DELUXE_BOX_F("DeluxeBoxF"),
     // 1m
     ADVANCED_GIFT("AdvancedGift"),
@@ -166,12 +172,14 @@ public enum IconKey {
     ADVANCED_GIFT_S("AdvancedGiftS"),
     ADVANCED_GIFT_P("AdvancedGiftP"),
     ADVANCED_GIFT_W("AdvancedGiftW"),
+    ADVANCED_GIFT_N("AdvancedGiftN"),
     // 500k
     ADVANCED_GIFT_2("AdvancedGift2"),
     ADVANCED_GIFT_22("AdvancedGift22"),
     ADVANCED_GIFT_S2("AdvancedGiftS2"),
     ADVANCED_GIFT_P2("AdvancedGiftP2"),
     ADVANCED_GIFT_W2("AdvancedGiftW2"),
+    ADVANCED_GIFT_N2("AdvancedGiftN2"),
     // 1.5m
     ADVANCED_GIFT_23("AdvancedGift23"),
     // 情定爱琴海
@@ -229,6 +237,7 @@ public enum IconKey {
     RBS1_GIFT("rbs1Gift"),
     RBP1_GIFT("rbp1Gift"),
     RBW1_GIFT("rbw1Gift"),
+    RBN1_GIFT("rbn1Gift"),
 
     RB2_GIFT("rb2Gift"),
     RB22_GIFT("rb22Gift"),
@@ -237,6 +246,7 @@ public enum IconKey {
     RBS2_GIFT("rbs2Gift"),
     RBP2_GIFT("rbp2Gift"),
     RBW2_GIFT("rbw2Gift"),
+    RBN2_GIFT("rbn2Gift"),
 
     RB3_GIFT("rb3Gift"),
     RB23_GIFT("rb23Gift"),
@@ -245,6 +255,7 @@ public enum IconKey {
     RBS3_GIFT("rbs3Gift"),
     RBP3_GIFT("rbp3Gift"),
     RBW3_GIFT("rbw3Gift"),
+    RBN3_GIFT("rbn3Gift"),
 
     RB4_GIFT("rb4Gift"),
     RB24_GIFT("rb24Gift"),
@@ -253,6 +264,7 @@ public enum IconKey {
     RBS4_GIFT("rbs4Gift"),
     RBP4_GIFT("rbp4Gift"),
     RBW4_GIFT("rbw4Gift"),
+    RBN4_GIFT("rbn4Gift"),
 
     RB5_GIFT("rb5Gift"),
     RB25_GIFT("rb25Gift"),
@@ -268,6 +280,7 @@ public enum IconKey {
     RBS8_GIFT("rbs8Gift"),
     RBP8_GIFT("rbp8Gift"),
     RBW8_GIFT("rbw8Gift"),
+    RBN8_GIFT("rbn8Gift"),
 
     RB29_GIFT("rb29Gift"),
     RB210_GIFT("rb210Gift"),
@@ -283,6 +296,7 @@ public enum IconKey {
     ABS5_GIFT("abs5Gift"),
     ABP5_GIFT("abp5Gift"),
     ABW5_GIFT("abw5Gift"),
+    ABN5_GIFT("abn5Gift"),
     ABF5_GIFT("abf5Gift"),
     AB6_GIFT("ab6Gift"),
     AB26_GIFT("ab26Gift"),

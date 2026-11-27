@@ -71,6 +71,7 @@ public enum StorageKey {
     BASIC_BOX_S_NUM("basicBoxSNum"),
     BASIC_BOX_P_NUM("basicBoxPNum"),
     BASIC_BOX_W_NUM("basicBoxWNum"),
+    BASIC_BOX_N_NUM("basicBoxNNum"),
     // 大盒子数量
     REGULAR_BOX_NUM("RegularBoxNum"),
     REGULAR_BOX_2_NUM("RegularBox2Num"),
@@ -79,6 +80,7 @@ public enum StorageKey {
     REGULAR_BOX_S_NUM("RegularBoxSNum"),
     REGULAR_BOX_P_NUM("RegularBoxPNum"),
     REGULAR_BOX_W_NUM("RegularBoxWNum"),
+    REGULAR_BOX_N_NUM("RegularBoxNNum"),
     // 全屏数量
     ADVANCED_BOX_NUM("AdvancedBoxNum"),
     ADVANCED_BOX_2_NUM("AdvancedBox2Num"),
@@ -87,6 +89,7 @@ public enum StorageKey {
     ADVANCED_BOX_S_NUM("AdvancedBoxSNum"),
     ADVANCED_BOX_P_NUM("AdvancedBoxPNum"),
     ADVANCED_BOX_W_NUM("AdvancedBoxWNum"),
+    ADVANCED_BOX_N_NUM("AdvancedBoxNNum"),
     ADVANCED_BOX_F_NUM("AdvancedBoxFNum"),
     // 辉煌数量
     DELUXE_BOX_NUM("DeluxeBoxNum"),
@@ -94,6 +97,7 @@ public enum StorageKey {
     DELUXE_BOX_S_NUM("DeluxeBoxSNum"),
     DELUXE_BOX_P_NUM("DeluxeBoxPNum"),
     DELUXE_BOX_W_NUM("DeluxeBoxWNum"),
+    DELUXE_BOX_N_NUM("DeluxeBoxNNum"),
     DELUXE_BOX_F_NUM("DeluxeBoxFNum"),
     // 1m 数量
     ADVANCED_GIFT_NUM("AdvancedGiftNum"),
@@ -103,12 +107,14 @@ public enum StorageKey {
     ADVANCED_GIFT_S_NUM("AdvancedGiftSNum"),
     ADVANCED_GIFT_P_NUM("AdvancedGiftPNum"),
     ADVANCED_GIFT_W_NUM("AdvancedGiftWNum"),
+    ADVANCED_GIFT_N_NUM("AdvancedGiftNNum"),
     // 500k 数量
     ADVANCED_GIFT_2_NUM("AdvancedGift2Num"),
     ADVANCED_GIFT_22_NUM("AdvancedGift22Num"),
     ADVANCED_GIFT_S2_NUM("AdvancedGiftS2Num"),
     ADVANCED_GIFT_P2_NUM("AdvancedGiftP2Num"),
     ADVANCED_GIFT_W2_NUM("AdvancedGiftW2Num"),
+    ADVANCED_GIFT_N2_NUM("AdvancedGiftN2Num"),
     // 1.5m 数量
     ADVANCED_GIFT_23_NUM("AdvancedGift23Num"),
     // 情定爱琴海数量
@@ -166,6 +172,7 @@ public enum StorageKey {
     RBS1_GIFT_NUM("RBS1GiftNum"),
     RBP1_GIFT_NUM("RBP1GiftNum"),
     RBW1_GIFT_NUM("RBW1GiftNum"),
+    RBN1_GIFT_NUM("RBN1GiftNum"),
 
     RB2_GIFT_NUM("RB2GiftNum"),
     RB22_GIFT_NUM("RB22GiftNum"),
@@ -174,6 +181,7 @@ public enum StorageKey {
     RBS2_GIFT_NUM("RBS2GiftNum"),
     RBP2_GIFT_NUM("RBP2GiftNum"),
     RBW2_GIFT_NUM("RBW2GiftNum"),
+    RBN2_GIFT_NUM("RBN2GiftNum"),
 
     RB3_GIFT_NUM("RB3GiftNum"),
     RB23_GIFT_NUM("RB23GiftNum"),
@@ -182,6 +190,7 @@ public enum StorageKey {
     RBS3_GIFT_NUM("RBS3GiftNum"),
     RBP3_GIFT_NUM("RBP3GiftNum"),
     RBW3_GIFT_NUM("RBW3GiftNum"),
+    RBN3_GIFT_NUM("RBN3GiftNum"),
 
     RB4_GIFT_NUM("RB4GiftNum"),
     RB24_GIFT_NUM("RB24GiftNum"),
@@ -190,6 +199,7 @@ public enum StorageKey {
     RBS4_GIFT_NUM("RBS4GiftNum"),
     RBP4_GIFT_NUM("RBP4GiftNum"),
     RBW4_GIFT_NUM("RBW4GiftNum"),
+    RBN4_GIFT_NUM("RBN4GiftNum"),
 
     RB5_GIFT_NUM("RB5GiftNum"),
     RB25_GIFT_NUM("RB25GiftNum"),
@@ -205,6 +215,7 @@ public enum StorageKey {
     RBS8_GIFT_NUM("RBS8GiftNum"),
     RBP8_GIFT_NUM("RBP8GiftNum"),
     RBW8_GIFT_NUM("RBW8GiftNum"),
+    RBN8_GIFT_NUM("RBN8GiftNum"),
 
     RB29_GIFT_NUM("RB29GiftNum"),
     RB210_GIFT_NUM("RB210GiftNum"),
@@ -220,6 +231,7 @@ public enum StorageKey {
     ABS5_GIFT_NUM("ABS5GiftNum"),
     ABP5_GIFT_NUM("ABP5GiftNum"),
     ABW5_GIFT_NUM("ABW5GiftNum"),
+    ABN5_GIFT_NUM("ABN5GiftNum"),
     ABF5_GIFT_NUM("ABF5GiftNum"),
     AB6_GIFT_NUM("AB6GiftNum"),
     AB26_GIFT_NUM("AB26GiftNum"),

@@ -38,6 +38,8 @@ public class EventData {
     public static final Event PLAY_TREASURE = new Event(TowerData.PLAY_TREASURE);
     // 沧山密藏
     public static final Event WEATHERED_TREASURE = new Event(TowerData.WEATHERED_TREASURE);
+    // 幻夜密藏
+    public static final Event NIGHT_TREASURE = new Event(TowerData.NIGHT_TREASURE);
     // 蘑菇塔
     public static final Event MR_TREASURE = new Event(TowerData.MR_TREASURE);
 
@@ -57,6 +59,7 @@ public class EventData {
         eventSampler.addModel(new SampleModel<>(CARNIVAL_TREASURE, 20));
         eventSampler.addModel(new SampleModel<>(PLAY_TREASURE, 20));
         eventSampler.addModel(new SampleModel<>(WEATHERED_TREASURE, 20));
+        eventSampler.addModel(new SampleModel<>(NIGHT_TREASURE, 20));
         eventSampler.addModel(new SampleModel<>(MR_TREASURE, 20));
 
         event2Sampler.addModel(new SampleModel<>(NOTHING, 30000));
@@ -70,6 +73,7 @@ public class EventData {
         event2Sampler.addModel(new SampleModel<>(CARNIVAL_TREASURE, 20));
         event2Sampler.addModel(new SampleModel<>(PLAY_TREASURE, 20));
         event2Sampler.addModel(new SampleModel<>(WEATHERED_TREASURE, 20));
+        event2Sampler.addModel(new SampleModel<>(NIGHT_TREASURE, 20));
         event2Sampler.addModel(new SampleModel<>(MR_TREASURE, 20));
     }
 
@@ -98,6 +102,7 @@ public class EventData {
                 || event == CARNIVAL_TREASURE
                 || event == PLAY_TREASURE
                 || event == WEATHERED_TREASURE
+                || event == NIGHT_TREASURE
                 || event == MR_TREASURE;
     }
 }
