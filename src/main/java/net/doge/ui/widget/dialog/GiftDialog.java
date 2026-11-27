@@ -5,7 +5,7 @@ import net.doge.constant.StorageKey;
 import net.doge.data.storage.DataStorage;
 import net.doge.data.ItemData;
 import net.doge.data.storage.GiftCensusStorage;
-import net.doge.model.Item;
+import net.doge.entity.Item;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.button.GButton;
 import net.doge.ui.widget.color.GColor;

@@ -1,4 +1,4 @@
-package net.doge.model;
+package net.doge.entity;
 
 import lombok.Data;
 import net.doge.constant.TussleStatus;

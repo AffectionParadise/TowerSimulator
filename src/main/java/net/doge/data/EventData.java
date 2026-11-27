@@ -1,8 +1,8 @@
 package net.doge.data;
 
-import net.doge.model.Event;
-import net.doge.model.SampleModel;
-import net.doge.model.Sampler;
+import net.doge.entity.Event;
+import net.doge.entity.SampleModel;
+import net.doge.entity.Sampler;
 
 /**
  * 事件数据

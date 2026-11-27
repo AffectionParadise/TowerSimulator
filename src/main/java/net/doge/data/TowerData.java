@@ -1,7 +1,7 @@
 package net.doge.data;
 
 import net.doge.constant.IconKey;
-import net.doge.model.*;
+import net.doge.entity.*;
 import net.doge.ui.widget.color.GColor;
 
 import java.util.LinkedList;

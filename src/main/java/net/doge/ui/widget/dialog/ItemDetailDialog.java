@@ -1,9 +1,9 @@
 package net.doge.ui.widget.dialog;
 
 import net.doge.constant.IconKey;
-import net.doge.model.Item;
-import net.doge.model.ItemProbabilityModel;
-import net.doge.model.Sampler;
+import net.doge.entity.Item;
+import net.doge.entity.ItemProbabilityModel;
+import net.doge.entity.Sampler;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.label.GLabel;
 import net.doge.ui.widget.panel.GPanel;

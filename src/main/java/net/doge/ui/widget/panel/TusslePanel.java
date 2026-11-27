@@ -3,7 +3,7 @@ package net.doge.ui.widget.panel;
 import net.doge.constant.TussleStatus;
 import net.doge.data.FontData;
 import net.doge.data.TussleData;
-import net.doge.model.Tussle;
+import net.doge.entity.Tussle;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.button.GButton;
 import net.doge.ui.widget.color.GColor;

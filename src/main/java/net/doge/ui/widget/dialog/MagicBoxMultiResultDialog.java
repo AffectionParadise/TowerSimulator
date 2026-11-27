@@ -1,6 +1,6 @@
 package net.doge.ui.widget.dialog;
 
-import net.doge.model.*;
+import net.doge.entity.*;
 import net.doge.ui.TowerUI;
 
 import javax.swing.*;

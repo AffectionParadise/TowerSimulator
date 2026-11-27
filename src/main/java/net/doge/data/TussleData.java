@@ -1,8 +1,8 @@
 package net.doge.data;
 
-import net.doge.model.SampleModel;
-import net.doge.model.Sampler;
-import net.doge.model.Tussle;
+import net.doge.entity.SampleModel;
+import net.doge.entity.Sampler;
+import net.doge.entity.Tussle;
 
 /**
  * 角逐数据

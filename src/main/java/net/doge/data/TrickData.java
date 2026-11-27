@@ -1,9 +1,9 @@
 package net.doge.data;
 
 import net.doge.constant.TrickType;
-import net.doge.model.SampleModel;
-import net.doge.model.Sampler;
-import net.doge.model.Trick;
+import net.doge.entity.SampleModel;
+import net.doge.entity.Sampler;
+import net.doge.entity.Trick;
 
 public class TrickData {
     public static Sampler<Trick> trickSampler;

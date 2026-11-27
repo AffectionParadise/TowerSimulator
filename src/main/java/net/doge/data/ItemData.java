@@ -3,9 +3,9 @@ package net.doge.data;
 import net.doge.constant.IconKey;
 import net.doge.constant.ItemType;
 import net.doge.constant.StorageKey;
-import net.doge.model.Item;
-import net.doge.model.SampleModel;
-import net.doge.model.Sampler;
+import net.doge.entity.Item;
+import net.doge.entity.SampleModel;
+import net.doge.entity.Sampler;
 import net.doge.ui.widget.color.GColor;
 import net.doge.util.ListUtil;
 

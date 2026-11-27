@@ -1,7 +1,7 @@
 package net.doge.data;
 
 import net.doge.constant.IconKey;
-import net.doge.model.Transaction;
+import net.doge.entity.Transaction;
 
 import java.util.LinkedList;
 import java.util.List;

@@ -2,7 +2,7 @@ package net.doge.ui.widget.dialog;
 
 import lombok.Getter;
 import net.doge.data.BonusData;
-import net.doge.model.Bonus;
+import net.doge.entity.Bonus;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.button.GButton;
 import net.doge.ui.widget.color.GColor;

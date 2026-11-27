@@ -1,7 +1,7 @@
 package net.doge.data.storage;
 
 import lombok.Getter;
-import net.doge.model.GiftRecord;
+import net.doge.entity.GiftRecord;
 
 import java.util.LinkedList;
 

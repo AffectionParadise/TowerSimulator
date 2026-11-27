@@ -1,9 +1,9 @@
 package net.doge.data;
 
 import net.doge.constant.IconKey;
-import net.doge.model.Bonus;
-import net.doge.model.SampleModel;
-import net.doge.model.Sampler;
+import net.doge.entity.Bonus;
+import net.doge.entity.SampleModel;
+import net.doge.entity.Sampler;
 import net.doge.util.ListUtil;
 
 import java.util.LinkedList;

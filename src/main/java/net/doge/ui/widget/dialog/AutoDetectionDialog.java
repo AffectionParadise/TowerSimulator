@@ -2,8 +2,8 @@ package net.doge.ui.widget.dialog;
 
 import lombok.Getter;
 import net.doge.data.TowerData;
-import net.doge.model.Item;
-import net.doge.model.SampleModel;
+import net.doge.entity.Item;
+import net.doge.entity.SampleModel;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.button.GButton;
 import net.doge.ui.widget.color.GColor;

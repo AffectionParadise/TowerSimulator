@@ -1,4 +1,4 @@
-package net.doge.model;
+package net.doge.entity;
 
 import lombok.Getter;
 import net.doge.util.RandomUtil;

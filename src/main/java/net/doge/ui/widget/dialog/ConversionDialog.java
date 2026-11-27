@@ -2,8 +2,8 @@ package net.doge.ui.widget.dialog;
 
 import net.doge.data.AccountData;
 import net.doge.data.FontData;
-import net.doge.model.Item;
-import net.doge.model.Vip;
+import net.doge.entity.Item;
+import net.doge.entity.Vip;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.color.GColor;
 import net.doge.ui.widget.label.GLabel;

@@ -1,9 +1,9 @@
 package net.doge.ui.widget.dialog;
 
 import net.doge.data.FontData;
-import net.doge.model.Compound;
-import net.doge.model.Item;
-import net.doge.model.Sampler;
+import net.doge.entity.Compound;
+import net.doge.entity.Item;
+import net.doge.entity.Sampler;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.color.GColor;
 import net.doge.ui.widget.label.GLabel;

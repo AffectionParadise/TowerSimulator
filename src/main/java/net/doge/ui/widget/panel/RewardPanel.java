@@ -1,8 +1,8 @@
 package net.doge.ui.widget.panel;
 
 import net.doge.data.storage.DataStorage;
-import net.doge.model.Item;
-import net.doge.model.Reward;
+import net.doge.entity.Item;
+import net.doge.entity.Reward;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.color.GColor;
 import net.doge.ui.widget.label.GLabel;

@@ -3,7 +3,7 @@ package net.doge.ui.widget.dialog;
 import net.doge.data.ItemData;
 import net.doge.data.TowerData;
 import net.doge.data.storage.BackpackStorage;
-import net.doge.model.Item;
+import net.doge.entity.Item;
 import net.doge.ui.TowerUI;
 
 import javax.swing.*;

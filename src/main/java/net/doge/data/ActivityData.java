@@ -2,7 +2,7 @@ package net.doge.data;
 
 import net.doge.constant.ItemType;
 import net.doge.constant.StorageKey;
-import net.doge.model.*;
+import net.doge.entity.*;
 
 import java.util.LinkedList;
 import java.util.List;

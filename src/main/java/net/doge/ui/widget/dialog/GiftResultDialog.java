@@ -5,7 +5,7 @@ import net.doge.data.TrickData;
 import net.doge.data.storage.DataStorage;
 import net.doge.data.storage.GiftCensusStorage;
 import net.doge.data.storage.GiftRecordStorage;
-import net.doge.model.*;
+import net.doge.entity.*;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.color.GColor;
 import net.doge.util.MapUtil;

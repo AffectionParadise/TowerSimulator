@@ -3,7 +3,7 @@ package net.doge.ui.widget.dialog;
 import net.doge.constant.IconKey;
 import net.doge.data.CompoundData;
 import net.doge.data.storage.DataStorage;
-import net.doge.model.*;
+import net.doge.entity.*;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.button.GButton;
 import net.doge.ui.widget.color.GColor;

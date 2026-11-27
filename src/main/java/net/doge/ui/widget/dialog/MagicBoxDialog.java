@@ -4,7 +4,7 @@ import net.doge.constant.IconKey;
 import net.doge.data.ItemData;
 import net.doge.data.MagicBoxData;
 import net.doge.data.storage.DataStorage;
-import net.doge.model.*;
+import net.doge.entity.*;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.button.GButton;
 import net.doge.ui.widget.color.GColor;

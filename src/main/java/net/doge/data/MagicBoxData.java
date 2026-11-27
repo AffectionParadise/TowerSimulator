@@ -1,9 +1,9 @@
 package net.doge.data;
 
-import net.doge.model.Compound;
-import net.doge.model.Item;
-import net.doge.model.SampleModel;
-import net.doge.model.Sampler;
+import net.doge.entity.Compound;
+import net.doge.entity.Item;
+import net.doge.entity.SampleModel;
+import net.doge.entity.Sampler;
 import net.doge.util.ListUtil;
 
 import java.util.LinkedList;

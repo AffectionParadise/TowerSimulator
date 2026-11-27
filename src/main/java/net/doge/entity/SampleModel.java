@@ -1,4 +1,4 @@
-package net.doge.model;
+package net.doge.entity;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

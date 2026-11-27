@@ -2,7 +2,7 @@ package net.doge.ui.widget.dialog;
 
 import lombok.Getter;
 import net.doge.data.FontData;
-import net.doge.model.Tower;
+import net.doge.entity.Tower;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.button.GButton;
 import net.doge.ui.widget.color.GColor;

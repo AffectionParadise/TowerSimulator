@@ -9,10 +9,10 @@ import net.doge.data.ItemData;
 import net.doge.data.storage.DataStorage;
 import net.doge.data.storage.GiftCensusStorage;
 import net.doge.data.storage.GiftRecordStorage;
-import net.doge.model.Account;
-import net.doge.model.GiftRecord;
-import net.doge.model.Reward;
-import net.doge.model.Vip;
+import net.doge.entity.Account;
+import net.doge.entity.GiftRecord;
+import net.doge.entity.Reward;
+import net.doge.entity.Vip;
 import net.doge.ui.TowerUI;
 import net.doge.util.JsonUtil;
 
