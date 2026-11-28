@@ -57,7 +57,7 @@ public class ItemData {
     private static Sampler<Item> bb2SubItemSampler = new Sampler<>();
     private static Sampler<Item> bbcSubItemSampler = new Sampler<>();
     private static Sampler<Item> bbmSubItemSampler = new Sampler<>();
-    private static List<Sampler<Item>> bbmExtraSubItemSamplers= new LinkedList<>();
+    private static List<Sampler<Item>> bbmExtraSubItemSamplers = new LinkedList<>();
     private static Sampler<Item> bbsSubItemSampler = new Sampler<>();
     private static Sampler<Item> bbpSubItemSampler = new Sampler<>();
     private static Sampler<Item> bbwSubItemSampler = new Sampler<>();
@@ -67,7 +67,7 @@ public class ItemData {
     private static Sampler<Item> rb2SubItemSampler = new Sampler<>();
     private static Sampler<Item> rbcSubItemSampler = new Sampler<>();
     private static Sampler<Item> rbmSubItemSampler = new Sampler<>();
-    private static List<Sampler<Item>> rbmExtraSubItemSamplers= new LinkedList<>();
+    private static List<Sampler<Item>> rbmExtraSubItemSamplers = new LinkedList<>();
     private static Sampler<Item> rbsSubItemSampler = new Sampler<>();
     private static Sampler<Item> rbpSubItemSampler = new Sampler<>();
     private static Sampler<Item> rbwSubItemSampler = new Sampler<>();
@@ -181,7 +181,9 @@ public class ItemData {
     public static Item ADVANCED_GIFT_S2;
     public static Item ADVANCED_GIFT_P2;
     public static Item ADVANCED_GIFT_W2;
+    public static Item ADVANCED_GIFT_W22;
     public static Item ADVANCED_GIFT_N2;
+    public static Item ADVANCED_GIFT_N22;
     public static Item ADVANCED_GIFT_23;
     // 情定爱琴海
     public static Item DELUXE_GIFT;
@@ -947,12 +949,26 @@ public class ItemData {
         ADVANCED_GIFT_W2.setPreferential(true);
         items.add(ADVANCED_GIFT_W2);
 
+        ADVANCED_GIFT_W22 = new Item("渊晶之蝎", ItemType.GIFT, IconKey.ADVANCED_GIFT_W22, StorageKey.ADVANCED_GIFT_W22_NUM);
+        ADVANCED_GIFT_W22.setHighlightColor(GColor.ULTIMATE_QUALITY);
+        ADVANCED_GIFT_W22.setValue(500000);
+        ADVANCED_GIFT_W22.setGiftPoints(80000);
+        ADVANCED_GIFT_W22.setPreferential(true);
+        items.add(ADVANCED_GIFT_W22);
+
         ADVANCED_GIFT_N2 = new Item("星云之箭", ItemType.GIFT, IconKey.ADVANCED_GIFT_N2, StorageKey.ADVANCED_GIFT_N2_NUM);
         ADVANCED_GIFT_N2.setHighlightColor(GColor.ULTIMATE_QUALITY);
         ADVANCED_GIFT_N2.setValue(500000);
         ADVANCED_GIFT_N2.setGiftPoints(80000);
         ADVANCED_GIFT_N2.setPreferential(true);
         items.add(ADVANCED_GIFT_N2);
+
+        ADVANCED_GIFT_N22 = new Item("星海夜航", ItemType.GIFT, IconKey.ADVANCED_GIFT_N22, StorageKey.ADVANCED_GIFT_N22_NUM);
+        ADVANCED_GIFT_N22.setHighlightColor(GColor.ULTIMATE_QUALITY);
+        ADVANCED_GIFT_N22.setValue(500000);
+        ADVANCED_GIFT_N22.setGiftPoints(80000);
+        ADVANCED_GIFT_N22.setPreferential(true);
+        items.add(ADVANCED_GIFT_N22);
 
         ADVANCED_GIFT_23 = new Item("棋逢对手", ItemType.GIFT, IconKey.ADVANCED_GIFT_23, StorageKey.ADVANCED_GIFT_23_NUM);
         ADVANCED_GIFT_23.setValue(1500000);
@@ -2669,6 +2685,13 @@ public class ItemData {
         advancedGiftW2.setNumSampler(advancedGiftW2NS);
         weatheredTreasureItemSampler.addModel(new SampleModel<>(advancedGiftW2, 10));
 
+        Sampler<Integer> advancedGiftW22NS = new Sampler<>();
+        advancedGiftW22NS.addModel(new SampleModel<>(1, 2000));
+        advancedGiftW22NS.addModelsLinearWeights(ListUtil.ofRange(2, 3), 10, 1);
+        Item advancedGiftW22 = ADVANCED_GIFT_W22.clone();
+        advancedGiftW22.setNumSampler(advancedGiftW22NS);
+        weatheredTreasureItemSampler.addModel(new SampleModel<>(advancedGiftW22, 10));
+
         weatheredTreasureItemSampler.addModel(new SampleModel<>(DELUXE_GIFT_10, 1));
     }
 
@@ -2747,6 +2770,13 @@ public class ItemData {
         Item advancedGiftN2 = ADVANCED_GIFT_N2.clone();
         advancedGiftN2.setNumSampler(advancedGiftN2NS);
         nightTreasureItemSampler.addModel(new SampleModel<>(advancedGiftN2, 10));
+
+        Sampler<Integer> advancedGiftN22NS = new Sampler<>();
+        advancedGiftN22NS.addModel(new SampleModel<>(1, 2000));
+        advancedGiftN22NS.addModelsLinearWeights(ListUtil.ofRange(2, 3), 10, 1);
+        Item advancedGiftN22 = ADVANCED_GIFT_N22.clone();
+        advancedGiftN22.setNumSampler(advancedGiftN22NS);
+        nightTreasureItemSampler.addModel(new SampleModel<>(advancedGiftN22, 10));
 
         nightTreasureItemSampler.addModel(new SampleModel<>(DELUXE_GIFT_10, 1));
     }

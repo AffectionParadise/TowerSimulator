@@ -179,7 +179,9 @@ public enum IconKey {
     ADVANCED_GIFT_S2("AdvancedGiftS2"),
     ADVANCED_GIFT_P2("AdvancedGiftP2"),
     ADVANCED_GIFT_W2("AdvancedGiftW2"),
+    ADVANCED_GIFT_W22("AdvancedGiftW22"),
     ADVANCED_GIFT_N2("AdvancedGiftN2"),
+    ADVANCED_GIFT_N22("AdvancedGiftN22"),
     // 1.5m
     ADVANCED_GIFT_23("AdvancedGift23"),
     // 情定爱琴海

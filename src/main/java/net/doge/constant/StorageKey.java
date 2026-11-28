@@ -114,7 +114,9 @@ public enum StorageKey {
     ADVANCED_GIFT_S2_NUM("AdvancedGiftS2Num"),
     ADVANCED_GIFT_P2_NUM("AdvancedGiftP2Num"),
     ADVANCED_GIFT_W2_NUM("AdvancedGiftW2Num"),
+    ADVANCED_GIFT_W22_NUM("AdvancedGiftW22Num"),
     ADVANCED_GIFT_N2_NUM("AdvancedGiftN2Num"),
+    ADVANCED_GIFT_N22_NUM("AdvancedGiftN22Num"),
     // 1.5m 数量
     ADVANCED_GIFT_23_NUM("AdvancedGift23Num"),
     // 情定爱琴海数量
