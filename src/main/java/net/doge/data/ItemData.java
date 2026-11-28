@@ -81,16 +81,16 @@ public class ItemData {
     private static Sampler<Item> absSubItemSampler = new Sampler<>();
     private static Sampler<Item> abpSubItemSampler = new Sampler<>();
     private static Sampler<Item> abwSubItemSampler = new Sampler<>();
-    private static Sampler<Item> abnSubItemSampler = new Sampler<>();
     private static Sampler<Item> abfSubItemSampler = new Sampler<>();
+    private static Sampler<Item> abnSubItemSampler = new Sampler<>();
     // 辉煌子物品生成器
     private static Sampler<Item> dbSubItemSampler = new Sampler<>();
     private static Sampler<Item> db2SubItemSampler = new Sampler<>();
     private static Sampler<Item> dbsSubItemSampler = new Sampler<>();
     private static Sampler<Item> dbpSubItemSampler = new Sampler<>();
     private static Sampler<Item> dbwSubItemSampler = new Sampler<>();
-    private static Sampler<Item> dbnSubItemSampler = new Sampler<>();
     private static Sampler<Item> dbfSubItemSampler = new Sampler<>();
+    private static Sampler<Item> dbnSubItemSampler = new Sampler<>();
 
     // 物品列表
     public static List<Item> items = new LinkedList<>();
@@ -157,16 +157,16 @@ public class ItemData {
     public static Item ADVANCED_BOX_S;
     public static Item ADVANCED_BOX_P;
     public static Item ADVANCED_BOX_W;
-    public static Item ADVANCED_BOX_N;
     public static Item ADVANCED_BOX_F;
+    public static Item ADVANCED_BOX_N;
     // 辉煌
     public static Item DELUXE_BOX;
     public static Item DELUXE_BOX_2;
     public static Item DELUXE_BOX_S;
     public static Item DELUXE_BOX_P;
     public static Item DELUXE_BOX_W;
-    public static Item DELUXE_BOX_N;
     public static Item DELUXE_BOX_F;
+    public static Item DELUXE_BOX_N;
     // 大件
     public static Item ADVANCED_GIFT;
     public static Item ADVANCED_GIFT_21;
@@ -307,10 +307,10 @@ public class ItemData {
 
     public static Item ABW5_GIFT;
 
-    public static Item ABN5_GIFT;
-
     public static Item ABF4_GIFT;
     public static Item ABF5_GIFT;
+
+    public static Item ABN5_GIFT;
     // 辉煌子物品
     public static Item DB1_GIFT;
     public static Item DB2_GIFT;
@@ -368,16 +368,16 @@ public class ItemData {
         initABSSubItemSampler();
         initABPSubItemSampler();
         initABWSubItemSampler();
-        initABNSubItemSampler();
         initABFSubItemSampler();
+        initABNSubItemSampler();
 
         initDBSubItemSampler();
         initDB2SubItemSampler();
         initDBSSubItemSampler();
         initDBPSubItemSampler();
         initDBWSubItemSampler();
-        initDBNSubItemSampler();
         initDBFSubItemSampler();
+        initDBNSubItemSampler();
     }
 
     // 所有物品
@@ -765,16 +765,6 @@ public class ItemData {
         ADVANCED_BOX_W.setSubItemSampler(abwSubItemSampler);
         items.add(ADVANCED_BOX_W);
 
-        ADVANCED_BOX_N = new Item("幻夜全屏", ItemType.BOX, IconKey.ADVANCED_BOX_N, StorageKey.ADVANCED_BOX_N_NUM);
-        ADVANCED_BOX_N.setHighlightColor(GColor.ULTIMATE_QUALITY);
-        ADVANCED_BOX_N.setValue(100000);
-        ADVANCED_BOX_N.setExchangeable(true);
-        ADVANCED_BOX_N.setExchangeCost(1500);
-        ADVANCED_BOX_N.setGiftExp(1500);
-        ADVANCED_BOX_N.setPreferential(true);
-        ADVANCED_BOX_N.setSubItemSampler(abnSubItemSampler);
-        items.add(ADVANCED_BOX_N);
-
         ADVANCED_BOX_F = new Item("流华全屏", ItemType.BOX, IconKey.ADVANCED_BOX_F, StorageKey.ADVANCED_BOX_F_NUM);
         ADVANCED_BOX_F.setHighlightColor(GColor.ULTIMATE_QUALITY);
         ADVANCED_BOX_F.setValue(100000);
@@ -784,6 +774,16 @@ public class ItemData {
         ADVANCED_BOX_F.setPreferential(true);
         ADVANCED_BOX_F.setSubItemSampler(abfSubItemSampler);
         items.add(ADVANCED_BOX_F);
+
+        ADVANCED_BOX_N = new Item("幻夜全屏", ItemType.BOX, IconKey.ADVANCED_BOX_N, StorageKey.ADVANCED_BOX_N_NUM);
+        ADVANCED_BOX_N.setHighlightColor(GColor.ULTIMATE_QUALITY);
+        ADVANCED_BOX_N.setValue(100000);
+        ADVANCED_BOX_N.setExchangeable(true);
+        ADVANCED_BOX_N.setExchangeCost(1500);
+        ADVANCED_BOX_N.setGiftExp(1500);
+        ADVANCED_BOX_N.setPreferential(true);
+        ADVANCED_BOX_N.setSubItemSampler(abnSubItemSampler);
+        items.add(ADVANCED_BOX_N);
 
         // 辉煌
         DELUXE_BOX = new Item("木兰辉煌", ItemType.BOX, IconKey.DELUXE_BOX, StorageKey.DELUXE_BOX_NUM);
@@ -836,16 +836,6 @@ public class ItemData {
         DELUXE_BOX_W.setSubItemSampler(dbwSubItemSampler);
         items.add(DELUXE_BOX_W);
 
-        DELUXE_BOX_N = new Item("幻夜辉煌", ItemType.BOX, IconKey.DELUXE_BOX_N, StorageKey.DELUXE_BOX_N_NUM);
-        DELUXE_BOX_N.setHighlightColor(GColor.ULTIMATE_QUALITY);
-        DELUXE_BOX_N.setValue(300000);
-        DELUXE_BOX_N.setExchangeable(true);
-        DELUXE_BOX_N.setExchangeCost(4500);
-        DELUXE_BOX_N.setGiftExp(4500);
-        DELUXE_BOX_N.setPreferential(true);
-        DELUXE_BOX_N.setSubItemSampler(dbnSubItemSampler);
-        items.add(DELUXE_BOX_N);
-
         DELUXE_BOX_F = new Item("流华辉煌", ItemType.BOX, IconKey.DELUXE_BOX_F, StorageKey.DELUXE_BOX_F_NUM);
         DELUXE_BOX_F.setHighlightColor(GColor.ULTIMATE_QUALITY);
         DELUXE_BOX_F.setValue(300000);
@@ -855,6 +845,16 @@ public class ItemData {
         DELUXE_BOX_F.setPreferential(true);
         DELUXE_BOX_F.setSubItemSampler(dbfSubItemSampler);
         items.add(DELUXE_BOX_F);
+
+        DELUXE_BOX_N = new Item("幻夜辉煌", ItemType.BOX, IconKey.DELUXE_BOX_N, StorageKey.DELUXE_BOX_N_NUM);
+        DELUXE_BOX_N.setHighlightColor(GColor.ULTIMATE_QUALITY);
+        DELUXE_BOX_N.setValue(300000);
+        DELUXE_BOX_N.setExchangeable(true);
+        DELUXE_BOX_N.setExchangeCost(4500);
+        DELUXE_BOX_N.setGiftExp(4500);
+        DELUXE_BOX_N.setPreferential(true);
+        DELUXE_BOX_N.setSubItemSampler(dbnSubItemSampler);
+        items.add(DELUXE_BOX_N);
 
         ADVANCED_GIFT = new Item("无暇天使", ItemType.GIFT, IconKey.ADVANCED_GIFT, StorageKey.ADVANCED_GIFT_NUM);
         ADVANCED_GIFT.setValue(1000000);
@@ -1447,11 +1447,6 @@ public class ItemData {
         ABW5_GIFT.setGiftPoints(48000);
         items.add(ABW5_GIFT);
 
-        ABN5_GIFT = new Item("星夜领航员", ItemType.GIFT, IconKey.ABN5_GIFT, StorageKey.ABN5_GIFT_NUM);
-        ABN5_GIFT.setValue(300000);
-        ABN5_GIFT.setGiftPoints(48000);
-        items.add(ABN5_GIFT);
-
         ABF4_GIFT = new Item("心弦恋歌", ItemType.GIFT, IconKey.ABF4_GIFT, StorageKey.ABF4_GIFT_NUM);
         ABF4_GIFT.setValue(100000);
         ABF4_GIFT.setGiftPoints(16000);
@@ -1461,6 +1456,11 @@ public class ItemData {
         ABF5_GIFT.setValue(300000);
         ABF5_GIFT.setGiftPoints(48000);
         items.add(ABF5_GIFT);
+
+        ABN5_GIFT = new Item("星夜领航员", ItemType.GIFT, IconKey.ABN5_GIFT, StorageKey.ABN5_GIFT_NUM);
+        ABN5_GIFT.setValue(300000);
+        ABN5_GIFT.setGiftPoints(48000);
+        items.add(ABN5_GIFT);
 
         // 辉煌
         DB1_GIFT = new Item("命乾无极", ItemType.GIFT, IconKey.DB1_GIFT, StorageKey.DB1_GIFT_NUM);
@@ -2706,13 +2706,6 @@ public class ItemData {
         advancedCoin.setNumSampler(advancedCoinNS);
         nightTreasureItemSampler.addModel(new SampleModel<>(advancedCoin, 40));
 
-        Sampler<Integer> advancedBoxNNS = new Sampler<>();
-        advancedBoxNNS.addModelsLinearWeights(ListUtil.ofRange(1, 3), 2000, 200);
-        advancedBoxNNS.addModelsLinearWeights(ListUtil.ofRange(4, 10), 30, 1);
-        Item advancedBoxN = ADVANCED_BOX_N.clone();
-        advancedBoxN.setNumSampler(advancedBoxNNS);
-        nightTreasureItemSampler.addModel(new SampleModel<>(advancedBoxN, 200));
-
         Sampler<Integer> advancedBoxFNS = new Sampler<>();
         advancedBoxFNS.addModelsLinearWeights(ListUtil.ofRange(1, 3), 2000, 200);
         advancedBoxFNS.addModelsLinearWeights(ListUtil.ofRange(4, 10), 30, 1);
@@ -2720,12 +2713,12 @@ public class ItemData {
         advancedBoxF.setNumSampler(advancedBoxFNS);
         nightTreasureItemSampler.addModel(new SampleModel<>(advancedBoxF, 200));
 
-        Sampler<Integer> deluxeBoxNNS = new Sampler<>();
-        deluxeBoxNNS.addModelsLinearWeights(ListUtil.ofRange(1, 2), 2000, 200);
-        deluxeBoxNNS.addModelsLinearWeights(ListUtil.ofRange(3, 10), 30, 1);
-        Item deluxeBoxN = DELUXE_BOX_N.clone();
-        deluxeBoxN.setNumSampler(deluxeBoxNNS);
-        nightTreasureItemSampler.addModel(new SampleModel<>(deluxeBoxN, 50));
+        Sampler<Integer> advancedBoxNNS = new Sampler<>();
+        advancedBoxNNS.addModelsLinearWeights(ListUtil.ofRange(1, 3), 2000, 200);
+        advancedBoxNNS.addModelsLinearWeights(ListUtil.ofRange(4, 10), 30, 1);
+        Item advancedBoxN = ADVANCED_BOX_N.clone();
+        advancedBoxN.setNumSampler(advancedBoxNNS);
+        nightTreasureItemSampler.addModel(new SampleModel<>(advancedBoxN, 200));
 
         Sampler<Integer> deluxeBoxFNS = new Sampler<>();
         deluxeBoxFNS.addModelsLinearWeights(ListUtil.ofRange(1, 2), 2000, 200);
@@ -2733,6 +2726,13 @@ public class ItemData {
         Item deluxeBoxF = DELUXE_BOX_F.clone();
         deluxeBoxF.setNumSampler(deluxeBoxFNS);
         nightTreasureItemSampler.addModel(new SampleModel<>(deluxeBoxF, 50));
+
+        Sampler<Integer> deluxeBoxNNS = new Sampler<>();
+        deluxeBoxNNS.addModelsLinearWeights(ListUtil.ofRange(1, 2), 2000, 200);
+        deluxeBoxNNS.addModelsLinearWeights(ListUtil.ofRange(3, 10), 30, 1);
+        Item deluxeBoxN = DELUXE_BOX_N.clone();
+        deluxeBoxN.setNumSampler(deluxeBoxNNS);
+        nightTreasureItemSampler.addModel(new SampleModel<>(deluxeBoxN, 50));
 
         Sampler<Integer> advancedGiftNNS = new Sampler<>();
         advancedGiftNNS.addModel(new SampleModel<>(1, 2000));
@@ -3283,24 +3283,6 @@ public class ItemData {
         abwSubItemSampler.addModel(new SampleModel<>(AB6_GIFT, 10));
     }
 
-    private static void initABNSubItemSampler() {
-        Item abn1Gift = AB1_GIFT.clone();
-        abn1Gift.setBoxRegular(true);
-        abnSubItemSampler.addModel(new SampleModel<>(abn1Gift, 28));
-
-        Item abn2Gift = AB2_GIFT.clone();
-        abn2Gift.setBoxRegular(true);
-        abnSubItemSampler.addModel(new SampleModel<>(abn2Gift, 28));
-
-        Item abn3Gift = AB3_GIFT.clone();
-        abn3Gift.setBoxRegular(true);
-        abnSubItemSampler.addModel(new SampleModel<>(abn3Gift, 28));
-
-        abnSubItemSampler.addModel(new SampleModel<>(RBN8_GIFT, 4));
-        abnSubItemSampler.addModel(new SampleModel<>(ABN5_GIFT, 2));
-        abnSubItemSampler.addModel(new SampleModel<>(AB6_GIFT, 10));
-    }
-
     private static void initABFSubItemSampler() {
         Item abf1Gift = AB1_GIFT.clone();
         abf1Gift.setBoxRegular(true);
@@ -3317,6 +3299,24 @@ public class ItemData {
         abfSubItemSampler.addModel(new SampleModel<>(ABF4_GIFT, 4));
         abfSubItemSampler.addModel(new SampleModel<>(ABF5_GIFT, 2));
         abfSubItemSampler.addModel(new SampleModel<>(AB6_GIFT, 10));
+    }
+
+    private static void initABNSubItemSampler() {
+        Item abn1Gift = AB1_GIFT.clone();
+        abn1Gift.setBoxRegular(true);
+        abnSubItemSampler.addModel(new SampleModel<>(abn1Gift, 28));
+
+        Item abn2Gift = AB2_GIFT.clone();
+        abn2Gift.setBoxRegular(true);
+        abnSubItemSampler.addModel(new SampleModel<>(abn2Gift, 28));
+
+        Item abn3Gift = AB3_GIFT.clone();
+        abn3Gift.setBoxRegular(true);
+        abnSubItemSampler.addModel(new SampleModel<>(abn3Gift, 28));
+
+        abnSubItemSampler.addModel(new SampleModel<>(RBN8_GIFT, 4));
+        abnSubItemSampler.addModel(new SampleModel<>(ABN5_GIFT, 2));
+        abnSubItemSampler.addModel(new SampleModel<>(AB6_GIFT, 10));
     }
 
     // 辉煌子物品
@@ -3403,22 +3403,6 @@ public class ItemData {
         dbwSubItemSampler.addModel(new SampleModel<>(DB5_GIFT, 15));
     }
 
-    private static void initDBNSubItemSampler() {
-        dbnSubItemSampler.addModel(new SampleModel<>(DB1_GIFT, 5));
-
-        Item dbn2Gift = DB2_GIFT.clone();
-        dbn2Gift.setBoxRegular(true);
-        dbnSubItemSampler.addModel(new SampleModel<>(dbn2Gift, 35));
-
-        dbnSubItemSampler.addModel(new SampleModel<>(ABN5_GIFT, 10));
-
-        Item dbn4Gift = DB4_GIFT.clone();
-        dbn4Gift.setBoxRegular(true);
-        dbnSubItemSampler.addModel(new SampleModel<>(dbn4Gift, 35));
-
-        dbnSubItemSampler.addModel(new SampleModel<>(DB5_GIFT, 15));
-    }
-
     private static void initDBFSubItemSampler() {
         dbfSubItemSampler.addModel(new SampleModel<>(DB1_GIFT, 5));
 
@@ -3433,6 +3417,22 @@ public class ItemData {
         dbfSubItemSampler.addModel(new SampleModel<>(dbf4Gift, 35));
 
         dbfSubItemSampler.addModel(new SampleModel<>(DB5_GIFT, 15));
+    }
+
+    private static void initDBNSubItemSampler() {
+        dbnSubItemSampler.addModel(new SampleModel<>(DB1_GIFT, 5));
+
+        Item dbn2Gift = DB2_GIFT.clone();
+        dbn2Gift.setBoxRegular(true);
+        dbnSubItemSampler.addModel(new SampleModel<>(dbn2Gift, 35));
+
+        dbnSubItemSampler.addModel(new SampleModel<>(ABN5_GIFT, 10));
+
+        Item dbn4Gift = DB4_GIFT.clone();
+        dbn4Gift.setBoxRegular(true);
+        dbnSubItemSampler.addModel(new SampleModel<>(dbn4Gift, 35));
+
+        dbnSubItemSampler.addModel(new SampleModel<>(DB5_GIFT, 15));
     }
 
     // 构造多爆物品生成器
