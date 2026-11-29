@@ -10,7 +10,7 @@ import java.text.DecimalFormat;
 public class StrUtil {
     private static final DecimalFormat decimalFormat = new DecimalFormat("#.##%");
 
-    public static String formatValue(int value) {
+    public static String formatValue(long value) {
         if (value < 10000) return String.valueOf(value);
         else if (value < 1000000) return String.format("%.1fK", (double) value / 1000 - 0.05);
         else if (value < 1000000000) return String.format("%.1fM", (double) value / 1000000 - 0.05);

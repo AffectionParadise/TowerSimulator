@@ -23,11 +23,11 @@ public class Account {
     // 下一 show 等级所需经验值
     private int showExpRequired;
     // 下一 show 等级已获取经验值
-    private int showExpGained;
+    private long showExpGained;
     // 贵族
     private Noble noble;
     // 会员剩余步数
-    private int vipStepLeft;
+    private long vipStepLeft;
     // 会员
     private Vip vip;
 
@@ -42,18 +42,18 @@ public class Account {
     }
 
     public void updateShowLevel() {
-        int totalShowExp = DataStorage.get(StorageKey.SHOW_EXP);
+        long totalShowExp = DataStorage.get(StorageKey.SHOW_EXP);
         int d = ShowData.EXP_INCREMENT, max = ShowData.MAX_LEVEL;
         for (int i = 1; i <= max; i++) {
-            if (totalShowExp >= i * (i - 1) * d / 2) showLevel = i;
+            if (totalShowExp >= (long) i * (i - 1) * d / 2) showLevel = i;
             else break;
         }
         showExpRequired = showLevel * d;
-        showExpGained = totalShowExp - showLevel * (showLevel - 1) * d / 2;
+        showExpGained = totalShowExp - (long) showLevel * (showLevel - 1) * d / 2;
     }
 
     public void updateNoble() {
-        int numConsumed = DataStorage.get(StorageKey.ADVANCED_COIN_CONSUMED);
+        long numConsumed = DataStorage.get(StorageKey.ADVANCED_COIN_CONSUMED);
         Noble noble = null;
         for (Noble nob : NobleData.nobles) {
             if (numConsumed < nob.getNumRequired()) break;
@@ -67,7 +67,7 @@ public class Account {
     }
 
     public void addVipStepLeft(int amount) {
-        vipStepLeft += amount;
+        vipStepLeft = Math.addExact(vipStepLeft, amount);
     }
 
     public GColor getTextColor() {

@@ -30,7 +30,7 @@ public class MagicBoxMultiResultDialog extends GDialog<GiftResult> {
             public Component getListCellRendererComponent(JList<?> list, Object value, int index, boolean isSelected, boolean cellHasFocus) {
                 GiftResult res = (GiftResult) value;
                 Item it = res.getItem();
-                int n = res.getNum();
+                long n = res.getNum();
                 return createCellPanel(it.getName(), it.getIconKey(), String.format("%s个", n), isSelected);
             }
         };
@@ -39,15 +39,15 @@ public class MagicBoxMultiResultDialog extends GDialog<GiftResult> {
     public void init() {
         // 开出
         Sampler<Item> itemSampler = compound.getItemSampler();
-        Map<Item, Integer> res = new LinkedHashMap<>();
+        Map<Item, Long> res = new LinkedHashMap<>();
         for (int i = 0; i < num; i++) {
             Item itemReceived = itemSampler.lottery().getItem();
             int numReceived = itemReceived.hasNumSampler() ? itemReceived.getNumSampler().lottery().getItem() : 1;
-            res.put(itemReceived, res.getOrDefault(itemReceived, 0) + numReceived);
+            res.put(itemReceived, res.getOrDefault(itemReceived, 0L) + numReceived);
         }
-        for (Map.Entry<Item, Integer> entry : res.entrySet()) {
+        for (Map.Entry<Item, Long> entry : res.entrySet()) {
             Item item = entry.getKey();
-            int num = entry.getValue();
+            long num = entry.getValue();
             ui.updateItemAmountAndView(item, num);
             listModel.addElement(new GiftResult(item, num));
         }

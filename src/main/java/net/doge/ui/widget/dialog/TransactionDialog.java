@@ -57,7 +57,7 @@ public class TransactionDialog extends GDialog<Transaction> {
             }
             // 扣除货币数量并回显
             DataStorage.add(csk, -cost);
-            int nn = DataStorage.get(csk);
+            long nn = DataStorage.get(csk);
             currencyLabel.setText(String.valueOf(nn));
             // 获得物品
             ui.updateItemAmountAndView(transaction.getItemReceived(), transaction.getNumReceived());

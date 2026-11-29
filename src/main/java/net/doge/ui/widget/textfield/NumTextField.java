@@ -1,7 +1,5 @@
 package net.doge.ui.widget.textfield;
 
-import net.doge.data.FontData;
-
 import javax.swing.text.*;
 
 public class NumTextField extends GTextField {
@@ -34,7 +32,14 @@ public class NumTextField extends GTextField {
             }
 
             private boolean isValid(String text) {
-                return text.matches("\\d*");
+                if (text.isEmpty()) return true;
+                if (!text.matches("\\d+")) return false;
+                try {
+                    Integer.parseInt(text);
+                    return true;
+                } catch (NumberFormatException ignored) {
+                    return false;
+                }
             }
         });
     }

@@ -166,8 +166,8 @@ public class QuizPanel extends GPanel {
     private void updateAmount(int amount) {
         String text = numTextField.getText();
         if (text.isEmpty()) return;
-        int nn = Integer.parseInt(text) + amount;
-        int maxNum = DataStorage.get(quiz.getChipItem().getStorageKey());
+        long nn = (long) Integer.parseInt(text) + amount;
+        long maxNum = DataStorage.get(quiz.getChipItem().getStorageKey());
         numTextField.setText(String.valueOf(Math.max(Math.min(Math.min(nn, maxNum), quiz.getMaxStakeNum() - quiz.getStakeNum()), 0)));
     }
 

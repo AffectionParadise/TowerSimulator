@@ -44,7 +44,7 @@ public class GiftDialog extends GDialog<Item> {
     }
 
     // 更新礼物积分
-    public void updateGiftPoints(int amount) {
+    public void updateGiftPoints(long amount) {
         DataStorage.add(StorageKey.GIFT_POINTS, amount);
         giftPointsLabel.setText(String.valueOf(DataStorage.get(StorageKey.GIFT_POINTS)));
     }
@@ -58,7 +58,7 @@ public class GiftDialog extends GDialog<Item> {
     private void init() {
         for (Item item : ItemData.items) {
             if (!item.isPresent()) continue;
-            int num = GiftCensusStorage.get(item.getStorageKey());
+            long num = GiftCensusStorage.get(item.getStorageKey());
             if (num < 1) continue;
             listModel.addElement(item);
         }

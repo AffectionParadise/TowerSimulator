@@ -8,16 +8,18 @@ import java.util.Map;
 
 public class DataStorage {
     @Getter
-    protected static Map<StorageKey, Integer> storage = new HashMap<>();
+    protected static Map<StorageKey, Long> storage = new HashMap<>();
 
-    public static int get(StorageKey key) {
-        return storage.getOrDefault(key, 0);
+    public static long get(StorageKey key) {
+        return storage.getOrDefault(key, 0L);
     }
 
-    public static void add(StorageKey key, int value) {
-        int nv = get(key) + value;
-        storage.put(key, nv < 0 ? Integer.MAX_VALUE + nv + 1 : nv);
+    public static void add(StorageKey key, long value) {
+        long oldValue = get(key);
+        long newValue = Math.max(0L, Math.addExact(oldValue, value));
         // 消耗金蘑菇
-        if (key == StorageKey.ADVANCED_COIN_NUM && value < 0) add(StorageKey.ADVANCED_COIN_CONSUMED, -value);
+        if (key == StorageKey.ADVANCED_COIN_NUM && newValue < oldValue)
+            add(StorageKey.ADVANCED_COIN_CONSUMED, oldValue - newValue);
+        storage.put(key, newValue);
     }
 }

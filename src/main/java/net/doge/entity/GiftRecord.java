@@ -15,7 +15,7 @@ public class GiftRecord {
     // 子物品
     private List<GiftResult> results;
     // 总价值
-    private int totalValue;
+    private long totalValue;
     // 新
     private boolean isNew;
     // 时间戳

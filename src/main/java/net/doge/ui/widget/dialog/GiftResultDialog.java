@@ -38,14 +38,14 @@ public class GiftResultDialog extends GDialog<GiftResult> {
             public Component getListCellRendererComponent(JList<?> list, Object value, int index, boolean isSelected, boolean cellHasFocus) {
                 GiftResult res = (GiftResult) value;
                 Item it = res.getItem();
-                int n = res.getNum();
+                long n = res.getNum();
                 return createCellPanel(it.getName(), it.getIconKey(), String.format("%s个", n), isSelected);
             }
         };
     }
 
     public void init() {
-        int totalValue = 0, totalGiftPoints = 0;
+        long totalValue = 0, totalGiftPoints = 0;
         List<GiftResult> results = null;
         if (item.isBox()) {
             Sampler<Item> subItemSampler = item.getSubItemSampler();
@@ -68,8 +68,8 @@ public class GiftResultDialog extends GDialog<GiftResult> {
                 Integer v = entry.getValue();
 
                 GiftCensusStorage.add(it.getStorageKey(), v);
-                totalValue += v * it.getValue();
-                totalGiftPoints += v * it.getGiftPoints();
+                totalValue += (long) v * it.getValue();
+                totalGiftPoints += (long) v * it.getGiftPoints();
 
                 GiftResult result = new GiftResult(it, v);
                 results.add(result);
@@ -78,8 +78,8 @@ public class GiftResultDialog extends GDialog<GiftResult> {
             }
         } else {
             GiftCensusStorage.add(item.getStorageKey(), num);
-            totalValue += num * item.getValue();
-            totalGiftPoints += num * item.getGiftPoints();
+            totalValue += (long) num * item.getValue();
+            totalGiftPoints += (long) num * item.getGiftPoints();
 
             listModel.addElement(new GiftResult(item, num));
             d.addItemNonRepetitive(item);
@@ -87,7 +87,7 @@ public class GiftResultDialog extends GDialog<GiftResult> {
         // 增加礼物积分 总价值 礼物经验
         d.updateGiftPoints(totalGiftPoints);
         DataStorage.add(StorageKey.TOTAL_VALUE, totalValue);
-        DataStorage.add(StorageKey.GIFT_EXP, num * item.getGiftExp());
+        DataStorage.add(StorageKey.GIFT_EXP, (long) num * item.getGiftExp());
         // 礼物记录
         GiftRecord record = new GiftRecord(item, num, results, totalValue, true, System.currentTimeMillis());
         GiftRecordStorage.add(record);

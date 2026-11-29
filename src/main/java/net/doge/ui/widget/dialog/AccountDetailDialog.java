@@ -61,7 +61,7 @@ public class AccountDetailDialog extends GDialog {
         account.updateShowLevel();
         int showLevel = account.getShowLevel();
         int showExpRequired = account.getShowExpRequired();
-        int showExpGained = account.getShowExpGained();
+        long showExpGained = account.getShowExpGained();
         if (account.isMaxShowLevel()) {
             showLabel.setText(String.format("SHOW等级：%s，已达最大等级", showLevel));
             showProgress.setMaximum(1);
@@ -70,7 +70,7 @@ public class AccountDetailDialog extends GDialog {
         } else {
             showLabel.setText(String.format("SHOW等级：%s，再获得 %s 点经验可升下一级", showLevel, showExpRequired - showExpGained));
             showProgress.setMaximum(showExpRequired);
-            showProgress.setValue(showExpGained);
+            showProgress.setValue((int) Math.min(showExpGained, showExpRequired));
             showProgress.setString(String.format("%s / %s", showExpGained, showExpRequired));
         }
         showProgress.setStringPainted(true);
@@ -78,7 +78,7 @@ public class AccountDetailDialog extends GDialog {
         showProgress.setPreferredSize(d);
         showProgress.setMaximumSize(d);
 
-        int numConsumed = DataStorage.get(StorageKey.ADVANCED_COIN_CONSUMED);
+        long numConsumed = DataStorage.get(StorageKey.ADVANCED_COIN_CONSUMED);
         if (account.isNoble()) {
             if (NobleData.isLast(noble)) {
                 nobleLabel.setText(String.format("当前贵族：%s，已是最大等级", noble.getName()));
@@ -94,14 +94,14 @@ public class AccountDetailDialog extends GDialog {
                 nobleLabel.setIcon(IconUtil.getIcon(noble.getIconKey()));
                 nobleLabel.setForeground(noble.getHighlightColor().getAwtColor());
                 nobleProgress.setMaximum(numRequired);
-                nobleProgress.setValue(numConsumed);
+                nobleProgress.setValue((int) Math.min(numConsumed, numRequired));
                 nobleProgress.setString(String.format("%s / %s", numConsumed, numRequired));
             }
         } else {
             int numRequired = NobleData.nobles.get(0).getNumRequired();
             nobleLabel.setText(String.format("暂未解锁贵族，消耗 %s 金蘑菇可成为贵族", numRequired - numConsumed));
             nobleProgress.setMaximum(numRequired);
-            nobleProgress.setValue(numConsumed);
+            nobleProgress.setValue((int) Math.min(numConsumed, numRequired));
             nobleProgress.setString(String.format("%s / %s", numConsumed, numRequired));
         }
         nobleProgress.setStringPainted(true);

@@ -46,7 +46,7 @@ public class GiftPresentDialog extends GDialog<Item> {
     private void init() {
         for (Item item : ItemData.items) {
             if (!item.isPresent()) continue;
-            int num = DataStorage.get(item.getStorageKey());
+            long num = DataStorage.get(item.getStorageKey());
             if (num < 1) continue;
             listModel.addElement(item);
         }
@@ -54,7 +54,7 @@ public class GiftPresentDialog extends GDialog<Item> {
         maxBtn.addActionListener(e -> {
             Item selectedItem = list.getSelectedValue();
             if (selectedItem == null) return;
-            numTextField.setText(String.valueOf(DataStorage.get(selectedItem.getStorageKey())));
+            numTextField.setText(String.valueOf(Math.min(Integer.MAX_VALUE, DataStorage.get(selectedItem.getStorageKey()))));
         });
         minusBtn.addActionListener(e -> {
             String text = numTextField.getText();
@@ -66,7 +66,7 @@ public class GiftPresentDialog extends GDialog<Item> {
             String text = numTextField.getText();
             int num = 0;
             if (!text.isEmpty()) num = Integer.parseInt(text);
-            numTextField.setText(String.valueOf(num + 1));
+            if (num < Integer.MAX_VALUE) numTextField.setText(String.valueOf(num + 1));
         });
         presentBtn.addActionListener(e -> {
             Item selectedItem = list.getSelectedValue();
@@ -83,7 +83,7 @@ public class GiftPresentDialog extends GDialog<Item> {
             }
             // 扣除礼物数量并回显
             DataStorage.add(sk, -num);
-            int nn = DataStorage.get(sk);
+            long nn = DataStorage.get(sk);
             if (nn < 1) listModel.removeElement(selectedItem);
             else list.repaint();
             new GiftResultDialog(ui, d, selectedItem, num);

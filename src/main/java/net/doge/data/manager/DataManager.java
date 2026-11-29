@@ -33,23 +33,9 @@ public class DataManager {
             ItemData.advancedTower2ItemSampler.addWeight(vip.getSourceItem(), vip.getWeightIncrement());
         }
         // 礼物库存
-        JSONObject dataStorageJson = data.getJSONObject("DataStorage");
-        if (JsonUtil.notEmpty(dataStorageJson)) {
-            for (Map.Entry<String, Object> entry : dataStorageJson.entrySet()) {
-                StorageKey k = StorageKey.find(entry.getKey());
-                int v = (int) entry.getValue();
-                DataStorage.add(k, v);
-            }
-        }
+        loadCounts(data.getJSONObject("DataStorage"), DataStorage.getStorage());
         // 礼物统计
-        JSONObject giftCensusJson = data.getJSONObject("GiftCensus");
-        if (JsonUtil.notEmpty(giftCensusJson)) {
-            for (Map.Entry<String, Object> entry : giftCensusJson.entrySet()) {
-                StorageKey k = StorageKey.find(entry.getKey());
-                int v = (int) entry.getValue();
-                GiftCensusStorage.add(k, v);
-            }
-        }
+        loadCounts(data.getJSONObject("GiftCensus"), GiftCensusStorage.getStorage());
         // 送礼记录
         JSONArray giftRecordsJsonArray = data.getJSONArray("GiftRecords");
         if (JsonUtil.notEmpty(giftRecordsJsonArray)) {
@@ -91,6 +77,11 @@ public class DataManager {
         // 刷新数据显示
         ui.updateGatheredStepAmount(0);
         ui.updateItemAmountAndView(ItemData.ADVANCED_STEP, JsonUtil.isEmpty(data) ? 10000 : 0);
+    }
+
+    private static void loadCounts(JSONObject data, Map<StorageKey, Long> storage) {
+        if (data == null) return;
+        for (String key : data.keySet()) storage.merge(StorageKey.find(key), data.getLongValue(key), Math::addExact);
     }
 
     // 保存数据

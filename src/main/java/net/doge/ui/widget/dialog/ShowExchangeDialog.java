@@ -52,7 +52,7 @@ public class ShowExchangeDialog extends GDialog<Transaction> {
         transaction = new Transaction(IconKey.SHOW_EXP, showExp, 500, ItemData.REGULAR_COIN, 860);
 
         Item currency = transaction.getItemConsumed();
-        int total = DataStorage.get(currency.getStorageKey());
+        long total = DataStorage.get(currency.getStorageKey());
         currencyLabel.setText(String.valueOf(total));
         currencyLabel.setIcon(IconUtil.getIcon(currency.getIconThumbKey()));
         topBox.add(Box.createHorizontalGlue());
@@ -72,13 +72,16 @@ public class ShowExchangeDialog extends GDialog<Transaction> {
 
         minusBtn.addActionListener(e -> numSlider.setValue(numSlider.getValue() - 1));
 
-        numSlider.setMaximum(total / transaction.getCost());
+        numSlider.setMaximum((int) Math.min(Integer.MAX_VALUE, total / transaction.getCost()));
         numSlider.addChangeListener(e -> {
             int num = numSlider.getValue();
-            totalReceivedLabel.setText(String.format("兑换 %s 次，获得 %s", num, num * transaction.getNumReceived()));
+            totalReceivedLabel.setText(String.format("兑换 %s 次，获得 %s", num, (long) num * transaction.getNumReceived()));
         });
 
-        plusBtn.addActionListener(e -> numSlider.setValue(numSlider.getValue() + 1));
+        plusBtn.addActionListener(e -> {
+            int num = numSlider.getValue();
+            if (num < numSlider.getMaximum()) numSlider.setValue(num + 1);
+        });
 
         totalReceivedLabel.setHorizontalTextPosition(SwingConstants.LEFT);
         totalReceivedLabel.setIcon(IconUtil.getIcon(transaction.getItemReceived().getIconThumbKey()));
@@ -87,7 +90,7 @@ public class ShowExchangeDialog extends GDialog<Transaction> {
 
         exchangeBtn.addActionListener(e -> {
             int num = numSlider.getValue();
-            int totalCost = num * transaction.getCost();
+            long totalCost = (long) num * transaction.getCost();
             StorageKey csk = currency.getStorageKey();
             // 货币不足
             if (totalCost > DataStorage.get(csk)) {
@@ -96,11 +99,11 @@ public class ShowExchangeDialog extends GDialog<Transaction> {
             }
             // 扣除货币数量并回显
             DataStorage.add(csk, -totalCost);
-            int nt = DataStorage.get(csk);
+            long nt = DataStorage.get(csk);
             currencyLabel.setText(String.valueOf(nt));
-            numSlider.setMaximum(nt / transaction.getCost());
+            numSlider.setMaximum((int) Math.min(Integer.MAX_VALUE, nt / transaction.getCost()));
             // 兑换物品增加
-            DataStorage.add(transaction.getItemReceived().getStorageKey(), num * transaction.getNumReceived());
+            DataStorage.add(transaction.getItemReceived().getStorageKey(), (long) num * transaction.getNumReceived());
         });
 
         totalReceivedPanel.add(totalReceivedLabel);

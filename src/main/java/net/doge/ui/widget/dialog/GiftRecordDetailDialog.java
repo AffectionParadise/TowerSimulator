@@ -24,7 +24,7 @@ public class GiftRecordDetailDialog extends GDialog<GiftResult> {
             public Component getListCellRendererComponent(JList<?> list, Object value, int index, boolean isSelected, boolean cellHasFocus) {
                 GiftResult res = (GiftResult) value;
                 Item it = res.getItem();
-                int n = res.getNum();
+                long n = res.getNum();
                 return createCellPanel(it.getName(), it.getIconKey(), String.format("%s个", n), isSelected);
             }
         };

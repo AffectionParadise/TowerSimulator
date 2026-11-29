@@ -214,14 +214,14 @@ public class TowerUI extends JFrame {
     }
 
     // 更新物品数量并回显
-    public void updateItemAmountAndView(Item stepItem, int amount) {
+    public void updateItemAmountAndView(Item stepItem, long amount) {
         StorageKey sk = stepItem.getStorageKey();
         DataStorage.add(sk, amount);
         if (TowerData.currTower.getStepItem().equals(stepItem)) stepLabel.setText(String.valueOf(DataStorage.get(sk)));
     }
 
     // 更新积累步数
-    public void updateGatheredStepAmount(int amount) {
+    public void updateGatheredStepAmount(long amount) {
         DataStorage.add(StorageKey.GATHERED_STEP_NUM, amount);
         gatheredLabel.setText(String.valueOf(DataStorage.get(StorageKey.GATHERED_STEP_NUM)));
     }
@@ -357,7 +357,7 @@ public class TowerUI extends JFrame {
                 // 积累步数
                 updateGatheredStepAmount(stepCost);
                 // 三塔牌子经验
-                DataStorage.add(StorageKey.ADVANCED_STEP_EXP, stepCost * ActivityData.ADVANCED_STEP_EXP);
+                DataStorage.add(StorageKey.ADVANCED_STEP_EXP, (long) stepCost * ActivityData.ADVANCED_STEP_EXP);
             }
             // 计算倍率
             int rate = 1;
@@ -389,7 +389,7 @@ public class TowerUI extends JFrame {
             StorageKey key = blockItem.getStorageKey();
             DataStorage.add(key, num);
             // 皮肤 show 增加
-            if (blockItem.isSkin()) DataStorage.add(StorageKey.SHOW_EXP, num * blockItem.getShowExp());
+            if (blockItem.isSkin()) DataStorage.add(StorageKey.SHOW_EXP, (long) num * blockItem.getShowExp());
             // 角逐
             Tussle tussle = TussleData.currTussle;
             if (tussle.isProgressing()) {

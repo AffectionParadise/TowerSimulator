@@ -130,9 +130,10 @@ public class MagicBoxDialog extends GDialog<Compound> {
         maxBtn.addActionListener(e -> {
             Compound compound = list.getSelectedValue();
             if (compound == null) return;
-            int itemRequiredNum = DataStorage.get(compound.getItemRequired().getStorageKey());
-            int magicBoxNum = DataStorage.get(ItemData.MAGIC_BOX.getStorageKey());
-            numTextField.setText(String.valueOf(Math.min(itemRequiredNum, magicBoxNum)));
+            long itemRequiredNum = DataStorage.get(compound.getItemRequired().getStorageKey());
+            long magicBoxNum = DataStorage.get(ItemData.MAGIC_BOX.getStorageKey());
+            long maxNum = Math.min(magicBoxNum, itemRequiredNum / compound.getNumRequired());
+            numTextField.setText(String.valueOf(Math.min(Integer.MAX_VALUE, maxNum)));
         });
         minusBtn.addActionListener(e -> {
             String text = numTextField.getText();
@@ -144,7 +145,7 @@ public class MagicBoxDialog extends GDialog<Compound> {
             String text = numTextField.getText();
             int num = 0;
             if (!text.isEmpty()) num = Integer.parseInt(text);
-            numTextField.setText(String.valueOf(num + 1));
+            if (num < Integer.MAX_VALUE) numTextField.setText(String.valueOf(num + 1));
         });
         compundBtn.addActionListener(e -> {
             Compound compound = list.getSelectedValue();
@@ -154,19 +155,20 @@ public class MagicBoxDialog extends GDialog<Compound> {
             int num = Integer.parseInt(text);
             if (num < 1) return;
             Item itemRequired = compound.getItemRequired();
+            long keyCost = (long) compound.getNumRequired() * num;
             // 检查钥匙数量
-            if (compound.getNumRequired() * num > DataStorage.get(itemRequired.getStorageKey())) {
+            if (keyCost > DataStorage.get(itemRequired.getStorageKey())) {
                 new TipDialog(this, String.format("%s不足", itemRequired.getName()));
                 return;
             }
             // 检查魔盒数量
-            int magicBoxNum = DataStorage.get(ItemData.MAGIC_BOX.getStorageKey());
+            long magicBoxNum = DataStorage.get(ItemData.MAGIC_BOX.getStorageKey());
             if (magicBoxNum < num) {
                 new TipDialog(this, String.format("%s不足", ItemData.MAGIC_BOX.getName()));
                 return;
             }
             // 扣除钥匙和魔盒
-            DataStorage.add(itemRequired.getStorageKey(), -compound.getNumRequired() * num);
+            DataStorage.add(itemRequired.getStorageKey(), -keyCost);
             updateMagicBoxAmountView(-num);
             // 生成
             if (num == 1) new MagicBoxResultDialog(ui, this, compound);

@@ -59,23 +59,23 @@ public class Trick {
                 break;
             // 112 无序
             case DISORDER_112:
-                accepted = isDisorder(results, Arrays.asList(1, 1, 2));
+                accepted = isDisorder(results, Arrays.asList(1L, 1L, 2L));
                 break;
             // 123 无序
             case DISORDER_123:
-                accepted = isDisorder(results, Arrays.asList(1, 2, 3));
+                accepted = isDisorder(results, Arrays.asList(1L, 2L, 3L));
                 break;
             // 1234 无序
             case DISORDER_1234:
-                accepted = isDisorder(results, Arrays.asList(1, 2, 3, 4));
+                accepted = isDisorder(results, Arrays.asList(1L, 2L, 3L, 4L));
                 break;
             // 222/33/15
             case DISORDER_222_33_15:
-                accepted = isDisorder(results, Arrays.asList(2, 2, 2)) || isDisorder(results, Arrays.asList(3, 3)) || isDisorder(results, Arrays.asList(1, 5));
+                accepted = isDisorder(results, Arrays.asList(2L, 2L, 2L)) || isDisorder(results, Arrays.asList(3L, 3L)) || isDisorder(results, Arrays.asList(1L, 5L));
                 break;
             // 222/33/15 含碎片
             case DISORDER_222_33_15_WF:
-                accepted = (isDisorder(results, Arrays.asList(2, 2, 2)) || isDisorder(results, Arrays.asList(3, 3)) || isDisorder(results, Arrays.asList(1, 5))) && isWithFragment(results);
+                accepted = (isDisorder(results, Arrays.asList(2L, 2L, 2L)) || isDisorder(results, Arrays.asList(3L, 3L)) || isDisorder(results, Arrays.asList(1L, 5L))) && isWithFragment(results);
                 break;
             // 3 胞胎
             case SAME3:
@@ -95,7 +95,7 @@ public class Trick {
                 break;
             // 111 无序
             case SUB_111:
-                accepted = isSub(results, Arrays.asList(1, 1, 1));
+                accepted = isSub(results, Arrays.asList(1L, 1L, 1L));
                 break;
             // 5 胞胎及以上
             case SAME5:
@@ -320,8 +320,8 @@ public class Trick {
     }
 
     // 判断是否为某个数字序列(无序)
-    private boolean isDisorder(List<GiftResult> results, List<Integer> numsExpected) {
-        List<Integer> nums = new LinkedList<>();
+    private boolean isDisorder(List<GiftResult> results, List<Long> numsExpected) {
+        List<Long> nums = new LinkedList<>();
         for (GiftResult result : results) nums.add(result.getNum());
         Collections.sort(nums);
         Collections.sort(numsExpected);
@@ -337,15 +337,15 @@ public class Trick {
     }
 
     // 判断是否含某个数字序列(无序)
-    private boolean isSub(List<GiftResult> results, List<Integer> numsExpected) {
-        HashMap<Integer, Integer> freqMap = new HashMap<>();
+    private boolean isSub(List<GiftResult> results, List<Long> numsExpected) {
+        HashMap<Long, Integer> freqMap = new HashMap<>();
         // 统计每个数字出现次数
         for (GiftResult result : results) {
-            int num = result.getNum();
+            long num = result.getNum();
             freqMap.put(num, freqMap.getOrDefault(num, 0) + 1);
         }
         // 消耗子序列中数字次数
-        for (Integer num : numsExpected) {
+        for (Long num : numsExpected) {
             Integer count = freqMap.getOrDefault(num, 0);
             if (count == 0) return false;
             freqMap.put(num, count - 1);
@@ -403,7 +403,7 @@ public class Trick {
 
     // 判断是否爆指定价值礼物
     private boolean isExtreme(List<GiftResult> results, int value, int minNum) {
-        int num = 0;
+        long num = 0;
         for (GiftResult result : results) {
             if (result.getItem().getValue() == value) num += result.getNum();
         }
@@ -419,7 +419,7 @@ public class Trick {
 
     // 判断是否多爆
     private boolean isPacked(List<GiftResult> results, int numPresented) {
-        int num = 0;
+        long num = 0;
         for (GiftResult result : results) num += result.getNum();
         return num > numPresented;
     }

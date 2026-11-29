@@ -92,7 +92,7 @@ public class VipPanel extends GPanel {
             }
             // 扣除货币数量并回显
             DataStorage.add(csk, -cost);
-            int nn = DataStorage.get(csk);
+            long nn = DataStorage.get(csk);
             currencyLabel.setText(String.valueOf(nn));
             if (!account.isVip()) {
                 // 获得会员

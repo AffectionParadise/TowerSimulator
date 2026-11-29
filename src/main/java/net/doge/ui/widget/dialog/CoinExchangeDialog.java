@@ -74,7 +74,7 @@ public class CoinExchangeDialog extends GDialog<Item> {
                     String text = numTextField.getText();
                     if (text.isEmpty()) return;
                     int num = Integer.parseInt(text);
-                    int totalCost = num * item.getExchangeCost();
+                    long totalCost = (long) num * item.getExchangeCost();
                     totalCostLabel.setText(String.format("共计花费：%s", totalCost));
                 } catch (NumberFormatException ex) {
                     totalCostLabel.setText(null);
@@ -120,14 +120,14 @@ public class CoinExchangeDialog extends GDialog<Item> {
             String text = numTextField.getText();
             if (text.isEmpty()) return;
             int num = Integer.parseInt(text);
-            int maxNum = DataStorage.get(currency.getStorageKey()) / item.getExchangeCost();
+            long maxNum = Math.min(Integer.MAX_VALUE, DataStorage.get(currency.getStorageKey()) / item.getExchangeCost());
             if (num >= maxNum) return;
             numTextField.setText(String.valueOf(num + 1));
         });
         maxBtn.addActionListener(e -> {
             Item item = list.getSelectedValue();
             if (item == null) return;
-            int maxNum = DataStorage.get(currency.getStorageKey()) / item.getExchangeCost();
+            long maxNum = Math.min(Integer.MAX_VALUE, DataStorage.get(currency.getStorageKey()) / item.getExchangeCost());
             numTextField.setText(String.valueOf(maxNum));
         });
         exchangeBtn.addActionListener(e -> {
@@ -136,7 +136,7 @@ public class CoinExchangeDialog extends GDialog<Item> {
             String text = numTextField.getText();
             if (text.isEmpty()) return;
             int num = Integer.parseInt(text);
-            int totalCost = num * item.getExchangeCost();
+            long totalCost = (long) num * item.getExchangeCost();
             StorageKey csk = currency.getStorageKey();
             // 货币不足
             if (totalCost > DataStorage.get(csk)) {
@@ -145,7 +145,7 @@ public class CoinExchangeDialog extends GDialog<Item> {
             }
             // 扣除货币数量并回显
             DataStorage.add(csk, -totalCost);
-            int nn = DataStorage.get(csk);
+            long nn = DataStorage.get(csk);
             currencyLabel.setText(String.valueOf(nn));
             // 兑换物品增加
             DataStorage.add(item.getStorageKey(), num);

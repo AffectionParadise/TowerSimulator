@@ -100,7 +100,7 @@ public class RewardPanel extends GPanel {
                 itemLabel.setText(String.valueOf(reward.getNumReceived()));
                 itemLabel.setIcon(IconUtil.getIcon(itemReceived.getIconKey()));
 
-                int sn = DataStorage.get(itemRequired.getStorageKey());
+                long sn = DataStorage.get(itemRequired.getStorageKey());
                 int numRequired = reward.getNumRequired();
                 censusLabel.setForeground(reward.getStatusColor().getAwtColor());
                 censusLabel.setText(String.format("%s / %s", Math.min(sn, numRequired), numRequired));
