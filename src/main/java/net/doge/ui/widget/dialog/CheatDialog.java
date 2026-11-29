@@ -42,37 +42,53 @@ public class CheatDialog extends GDialog {
             String keyword = sp[0].toLowerCase();
             int num = Integer.parseInt(sp[1]);
             switch (keyword) {
+                // 增加一塔牌子
                 case "bstep":
                     ui.updateItemAmountAndView(ItemData.BASIC_STEP, num);
                     break;
+                // 增加二塔牌子
                 case "rstep":
                     ui.updateItemAmountAndView(ItemData.REGULAR_STEP, num);
                     break;
+                // 增加三塔牌子
                 case "astep":
                     ui.updateItemAmountAndView(ItemData.ADVANCED_STEP, num);
                     break;
+                // 增加金塔牌子
                 case "dstep":
                     ui.updateItemAmountAndView(ItemData.DELUXE_STEP, num);
                     break;
+                // 增加金币
                 case "coin":
                     DataStorage.add(StorageKey.COIN_NUM, num);
                     break;
+                // 增加金蘑菇
                 case "acoin":
                     DataStorage.add(StorageKey.ADVANCED_COIN_NUM, num);
                     break;
+                // 设置自动走塔时间间隔
                 case "amti":
                     ui.autoMoveTimer.setInitialDelay(num);
                     ui.autoMoveTimer.setDelay(num);
                     break;
+                // 自动爬塔
+                case "auto":
+                    boolean sil = ui.silent;
+                    ui.silent = true;
+                    for (int i = 0; i < num; i++) {
+                        boolean succeeded = ui.autoMove();
+                        if (!succeeded) break;
+                    }
+                    ui.silent = sil;
+                    break;
+                // 增加会员步数
                 case "vstep":
                     AccountData.account.addVipStepLeft(num);
                     break;
+                // 沉浸式走塔(屏蔽弹窗)
                 case "sil":
                     ui.silent = num != 0;
                     break;
-//                case "im":
-//                    ui.instantMotion = num != 0;
-//                    break;
             }
             dispose();
         });

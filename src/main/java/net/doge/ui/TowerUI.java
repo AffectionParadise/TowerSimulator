@@ -68,34 +68,7 @@ public class TowerUI extends JFrame {
         });
 
         // 自动探索
-        autoMoveTimer = new Timer(300, e -> {
-//            for (int i = 0, r = TowerData.currTower.r; i < r; i++) {
-//                for (int j = 0, c = TowerData.currTower.c; j < c; j++) {
-//                    TowerBlock block = TowerData.currTower.blocks[i][j];
-//                    if (!block.isActive() || block.isEmpty()) continue;
-//                    move(TowerData.currTower.x, TowerData.currTower.y, i, j);
-//                    return;
-//                }
-//            }
-
-//            int t = 1;
-//            if (instantMotion && autoMoveTimer.getDelay() == 0) t = 10000;
-//            for (int i = 0; i < t; i++) {
-            int wx = -1, wy = -1;
-            // 搜索其他优先拾取的物品
-            int[] p = findPreferential();
-            wx = p[0];
-            wy = p[1];
-            // 选取离终点最近的激活点
-            Tower tower = TowerData.currTower;
-            if (wx < 0 || wy < 0) {
-                p = findNearestExplorable(tower.r - 1, tower.c - 1);
-                wx = p[0];
-                wy = p[1];
-            }
-            move(tower.x, tower.y, wx, wy);
-//            }
-        });
+        autoMoveTimer = new Timer(300, e -> autoMove());
 
         // 作弊
         TowerUI THIS = this;
@@ -181,6 +154,7 @@ public class TowerUI extends JFrame {
         setVisible(true);
     }
 
+    // 生成地图
     private void generateBlocks(Tower tower, boolean isNew) {
         TowerData.currTower = tower;
         stepPlusBtn.setVisible(tower.isPurchasable());
@@ -271,9 +245,26 @@ public class TowerUI extends JFrame {
         generateBlocks(eventTriggeredTower, false);
     }
 
-    // 移动函数
-    private void move(int x1, int y1, int x2, int y2) {
-        if (!isReachable(x1, y1, x2, y2)) return;
+    // 自动移动
+    public boolean autoMove() {
+        int wx, wy;
+        // 搜索其他优先拾取的物品
+        int[] p = findPreferential();
+        wx = p[0];
+        wy = p[1];
+        // 选取离终点最近的激活点
+        Tower tower = TowerData.currTower;
+        if (wx < 0 || wy < 0) {
+            p = findNearestExplorable(tower.r - 1, tower.c - 1);
+            wx = p[0];
+            wy = p[1];
+        }
+        return move(tower.x, tower.y, wx, wy);
+    }
+
+    // 移动函数，返回是否移动成功
+    private boolean move(int x1, int y1, int x2, int y2) {
+        if (!isReachable(x1, y1, x2, y2)) return false;
         Tower tower = TowerData.currTower;
         // 是否无效移动
         boolean invalidMovement = tower.blocks[x2][y2].isEmpty();
@@ -281,7 +272,7 @@ public class TowerUI extends JFrame {
         if (!invalidMovement && tower.getStepCost() > DataStorage.get(tower.getStepItem().getStorageKey())) {
             if (autoMoveTimer.isRunning()) autoBtn.doClick();
             new TipDialog(this, String.format("%s不足", tower.getStepItem().getName()));
-            return;
+            return false;
         }
         // 还原起点
         activateBlock(x1, y1);
@@ -289,7 +280,7 @@ public class TowerUI extends JFrame {
         occupyBlock(x2, y2);
         // 更新终点的视野
         updateVision(x2, y2);
-        if (invalidMovement) return;
+        if (invalidMovement) return true;
         if (tower.blocks[x2][y2].isEnd()) {
             // 显示本关获得物品
             if (!silent) backpackBtn.doClick();
@@ -316,7 +307,7 @@ public class TowerUI extends JFrame {
             Sampler<Event> eventSampler = tower.getEventSampler();
             Event event = eventSampler.lottery().getItem();
             // 无
-            if (EventData.isNothing(event)) return;
+            if (EventData.isNothing(event)) return true;
             // 触发密藏
             if (EventData.isTreasure(event)) {
                 eventTriggeredTower = tower;
@@ -325,7 +316,7 @@ public class TowerUI extends JFrame {
                 t.setVisible(true);
                 if (!silent) {
                     TreasureDialog treasureDialog = new TreasureDialog(this);
-                    if (!treasureDialog.isConfirmed()) return;
+                    if (!treasureDialog.isConfirmed()) return true;
                 }
                 generateBlocks(t, true);
             }
@@ -333,7 +324,7 @@ public class TowerUI extends JFrame {
             else if (EventData.isBonusTrigger(event)) {
                 if (!silent) {
                     BonusDialog bonusDialog = new BonusDialog(this);
-                    if (!bonusDialog.isConfirmed()) return;
+                    if (!bonusDialog.isConfirmed()) return true;
                     currBonus = bonusDialog.getSelectedBonus();
                 } else currBonus = BonusData.BONUS2;
                 eventTriggeredTower = tower;
@@ -343,6 +334,7 @@ public class TowerUI extends JFrame {
                 currEvent = EventData.BONUS_TRIGGER;
             }
         }
+        return true;
     }
 
     // 更新某点周围视野
