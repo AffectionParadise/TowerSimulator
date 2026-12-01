@@ -46,37 +46,34 @@ public class TrickPanel extends GPanel {
         titleLabel.setIcon(IconUtil.getIcon(trick.getItemExpected().getIconKey()));
         tipLabel.setIcon(IconUtil.getIcon(trick.getItemRewarded().getIconThumbKey()));
         boolean accepted = trick.isAccepted();
-        if (accepted) {
-            tipLabel.setText(String.format("已完成，请领取奖励：%s", trick.getNumRewarded()));
-            receiveBtn.setText("领取");
-            receiveBtn.setEnabled(true);
-        } else {
-            if (trick.isChoice()) {
-                if (trick.isItemChosen())
-                    tipLabel.setText(String.format("我的选择：%s，选中后可获得奖励：%s", trick.getItemChosen().getName(), trick.getNumRewarded()));
-                else {
-                    tipLabel.setText(String.format("完成后可获得奖励：%s", trick.getNumRewarded()));
-                    choicePanel.removeAll();
-                    List<SampleModel<Item>> models = trick.getItemExpected().getSubItemSampler().getModels();
-                    for (SampleModel<Item> model : models) {
-                        Item item = model.getItem();
-                        if (!item.isBoxRegular()) continue;
-                        GButton btn = new GButton(item.getName(), GColor.LIGHT_BLUE);
-                        btn.addActionListener(e -> {
-                            trick.setItemChosen(item);
-                            tipLabel.setText(String.format("我的选择：%s，选中后可获得奖励：%s", item.getName(), trick.getNumRewarded()));
-                            choicePanel.removeAll();
-                        });
-                        choicePanel.add(btn);
-                    }
-                }
-            } else {
-                choicePanel.removeAll();
-                tipLabel.setText(String.format("完成后可获得奖励：%s", trick.getNumRewarded()));
+        String hitLabel = accepted ? "恭喜命中" : "未命中";
+        String rewardLabel = accepted ? "可领取奖励" : trick.getOpenedCount() == 0 ? "最多奖励" : "当前奖励";
+        tipLabel.setText(String.format("已开 %s 次，%s，%s： %s",
+                trick.getOpenedCount(), hitLabel, rewardLabel, trick.getCurrentRewardCount()));
+
+        choicePanel.removeAll();
+        if (!accepted && trick.isItemChosen()) {
+            GLabel chosenLabel = new GLabel(String.format("我的选择：%s", trick.getItemChosen().getName()));
+            chosenLabel.setFont(tipLabel.getFont());
+            chosenLabel.setForeground(GColor.DARK_PURPLE.getAwtColor());
+            choicePanel.add(chosenLabel);
+        } else if (!accepted && trick.isChoice()) {
+            List<SampleModel<Item>> models = trick.getItemExpected().getSubItemSampler().getModels();
+            for (SampleModel<Item> model : models) {
+                Item item = model.getItem();
+                if (!item.isBoxRegular()) continue;
+                GButton btn = new GButton(item.getName(), GColor.LIGHT_BLUE);
+                btn.addActionListener(e -> {
+                    trick.setItemChosen(item);
+                    updateTrickView();
+                });
+                choicePanel.add(btn);
             }
-            receiveBtn.setText("未达成");
-            receiveBtn.setEnabled(false);
         }
+        choicePanel.revalidate();
+        choicePanel.repaint();
+        receiveBtn.setText(accepted ? "领取" : "未达成");
+        receiveBtn.setEnabled(accepted);
         refreshBtn.setVisible(!accepted);
         costLabel.setVisible(!accepted);
     }
@@ -95,7 +92,8 @@ public class TrickPanel extends GPanel {
 
         receiveBtn.addActionListener(e -> {
             Trick trick = TrickData.currTrick;
-            ui.updateItemAmountAndView(trick.getItemRewarded(), trick.getNumRewarded());
+            if (!trick.isAccepted()) return;
+            ui.updateItemAmountAndView(trick.getItemRewarded(), trick.getCurrentRewardCount());
             TrickData.refresh();
             updateTrickView();
         });

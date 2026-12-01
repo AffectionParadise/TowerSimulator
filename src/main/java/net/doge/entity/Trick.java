@@ -2,6 +2,7 @@ package net.doge.entity;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
+import net.doge.constant.StorageKey;
 import net.doge.constant.TrickType;
 import net.doge.data.ItemData;
 
@@ -18,12 +19,14 @@ public class Trick {
     private int numExpected;
     // 奖励物品
     private Item itemRewarded;
-    // 奖励数量
+    // 扣除开盒成本前的奖励数量
     private int numRewarded;
     // 是否通过
     private boolean accepted;
     // 选择的物品
     private Item itemChosen;
+    // 已完成的符合要求的开盒次数
+    private long openedCount;
 
     public Trick(TrickType type, Item itemExpected, int numExpected, Item itemRewarded, int numRewarded) {
         this.type = type;
@@ -37,11 +40,32 @@ public class Trick {
         return String.format("送出 %s 个%s，出现%s", numExpected, itemExpected.getName(), type.getName());
     }
 
+    public int getCurrentRewardCount() {
+        int rewardPrice = itemRewarded.getStorageKey() == StorageKey.MAGIC_BOX_NUM ? 3000 : 300;
+        long openingCost = (long) numExpected * getBoxPriceInCents();
+        // 最多奖励已扣除首次开盒的成本
+        long chargedOpenings = Math.max(1, openedCount);
+        long rewardValue = (long) numRewarded * rewardPrice;
+        if (chargedOpenings > rewardValue / openingCost) return 1;
+        long remainingValue = rewardValue - chargedOpenings * openingCost;
+        return (int) Math.max(1, remainingValue / rewardPrice);
+    }
+
+    private int getBoxPriceInCents() {
+        String key = itemExpected.getStorageKey().name();
+        if (key.startsWith("BASIC_BOX_")) return 30;
+        if (key.startsWith("REGULAR_BOX_")) return 300;
+        if (key.startsWith("ADVANCED_BOX_")) return 3000;
+        if (key.startsWith("DELUXE_BOX_")) return 8000;
+        throw new IllegalStateException("未配置挑战盒子价格：" + itemExpected.getName());
+    }
+
     public boolean accept(GiftRecord record) {
         if (accepted) return false;
         Item itemPresented = record.getItemPresented();
         int numPresented = record.getNumPresented();
         if (!itemPresented.equals(itemExpected) || numPresented != numExpected) return false;
+        openedCount++;
         List<GiftResult> results = record.getResults();
         boolean accepted = false;
         switch (type) {
@@ -273,6 +297,7 @@ public class Trick {
     public void reset() {
         accepted = false;
         itemChosen = null;
+        openedCount = 0;
     }
 
     // 是否为选择类型的玩法
