@@ -37,7 +37,11 @@ public class Trick {
     }
 
     public String getTitle() {
-        return String.format("送出 %s 个%s，出现%s", numExpected, itemExpected.getName(), type.getName());
+        return getTitlePrefix() + type.getName();
+    }
+
+    public String getTitlePrefix() {
+        return String.format("送出 %s 个%s，出现", numExpected, itemExpected.getName());
     }
 
     public int getCurrentRewardCount() {
@@ -167,7 +171,7 @@ public class Trick {
                 break;
             // 爆 10k
             case EXTREME_10K:
-                accepted = isExtreme(results, 10000, 1);
+                accepted = atLeastExtreme(results, 10000, 1);
                 break;
             // 含隐藏
             case WM:
@@ -177,13 +181,21 @@ public class Trick {
             case NO_100K:
                 accepted = notExtreme(results, 100000);
                 break;
+            // 0-1 大
+            case AT_MOST_1_100K:
+                accepted = atMostExtreme(results, 100000, 1);
+                break;
             // 爆大
             case EXTREME_100K:
-                accepted = isExtreme(results, 100000, 1);
+                accepted = atLeastExtreme(results, 100000, 1);
                 break;
             // 爆 2 大及以上
             case EXTREME_100K_2:
-                accepted = isExtreme(results, 100000, 2);
+                accepted = atLeastExtreme(results, 100000, 2);
+                break;
+            // 爆 3 大及以上
+            case EXTREME_100K_3:
+                accepted = atLeastExtreme(results, 100000, 3);
                 break;
             // 无 300k
             case NO_300K:
@@ -191,7 +203,7 @@ public class Trick {
                 break;
             // 爆 300k
             case EXTREME_300K:
-                accepted = isExtreme(results, 300000, 1);
+                accepted = atLeastExtreme(results, 300000, 1);
                 break;
             // 无 500k
             case NO_500K:
@@ -199,7 +211,7 @@ public class Trick {
                 break;
             // 爆 500k
             case EXTREME_500K:
-                accepted = isExtreme(results, 500000, 1);
+                accepted = atLeastExtreme(results, 500000, 1);
                 break;
             // 2 不同 10k
             case DIFF2_1K:
@@ -426,8 +438,17 @@ public class Trick {
         return true;
     }
 
-    // 判断是否爆指定价值礼物
-    private boolean isExtreme(List<GiftResult> results, int value, int minNum) {
+    // 判断是否最多爆指定数量指定价值礼物
+    private boolean atMostExtreme(List<GiftResult> results, int value, int maxNum) {
+        long num = 0;
+        for (GiftResult result : results) {
+            if (result.getItem().getValue() == value) num += result.getNum();
+        }
+        return num <= maxNum;
+    }
+
+    // 判断是否至少爆指定数量指定价值礼物
+    private boolean atLeastExtreme(List<GiftResult> results, int value, int minNum) {
         long num = 0;
         for (GiftResult result : results) {
             if (result.getItem().getValue() == value) num += result.getNum();

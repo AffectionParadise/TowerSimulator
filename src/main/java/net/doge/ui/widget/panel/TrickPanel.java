@@ -24,6 +24,7 @@ public class TrickPanel extends GPanel {
     // 标题
     private GPanel titlePanel = new GPanel();
     private GLabel titleLabel = new GLabel();
+    private GLabel typeLabel = new GLabel();
     // 选择
     private GPanel choicePanel = new GPanel();
     // 提示
@@ -42,8 +43,9 @@ public class TrickPanel extends GPanel {
 
     private void updateTrickView() {
         Trick trick = TrickData.currTrick;
-        titleLabel.setText(trick.getTitle());
+        titleLabel.setText(trick.getTitlePrefix());
         titleLabel.setIcon(IconUtil.getIcon(trick.getItemExpected().getIconKey()));
+        typeLabel.setText(trick.getType().getName());
         tipLabel.setIcon(IconUtil.getIcon(trick.getItemRewarded().getIconThumbKey()));
         boolean accepted = trick.isAccepted();
         String hitLabel = accepted ? "恭喜命中" : "未命中";
@@ -79,9 +81,15 @@ public class TrickPanel extends GPanel {
     }
 
     private void init() {
+        FlowLayout titleLayout = new FlowLayout(FlowLayout.CENTER, 0, 5);
+        titleLayout.setAlignOnBaseline(true);
+        titlePanel.setLayout(titleLayout);
         titleLabel.setFont(FontData.TIP_FONT);
         titleLabel.setForeground(GColor.DEEP_GREEN.getAwtColor());
         titlePanel.add(titleLabel);
+        typeLabel.setFont(FontData.TIP_FONT);
+        typeLabel.setForeground(GColor.DARK_PURPLE.getAwtColor());
+        titlePanel.add(typeLabel);
 
         choicePanel.setLayout(new FlowLayout(FlowLayout.CENTER, 20, 10));
 

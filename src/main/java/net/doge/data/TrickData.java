@@ -26,6 +26,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_20_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX, 20, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_30_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX, 30, ItemData.ADVANCED_STEP, 4);
     public static final Trick BASIC_BOX_50_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX, 50, ItemData.MAGIC_BOX, 1);
+    public static final Trick BASIC_BOX_100_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX, 100, ItemData.MAGIC_BOX, 3);
     public static final Trick BASIC_BOX_DISORDER_123 = new Trick(TrickType.DISORDER_123, ItemData.BASIC_BOX, 6, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_DISORDER_1234 = new Trick(TrickType.DISORDER_1234, ItemData.BASIC_BOX, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_DISORDER_222_33_15 = new Trick(TrickType.DISORDER_222_33_15, ItemData.BASIC_BOX, 6, ItemData.MAGIC_BOX, 1);
@@ -37,6 +38,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_SAME7 = new Trick(TrickType.SAME7, ItemData.BASIC_BOX, 10, ItemData.MAGIC_BOX, 12);
     public static final Trick BASIC_BOX_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_20_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX, 20, ItemData.MAGIC_BOX, 2);
+    public static final Trick BASIC_BOX_100_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX, 100, ItemData.MAGIC_BOX, 29);
     public static final Trick BASIC_BOX_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.BASIC_BOX, 20, ItemData.ADVANCED_STEP, 3);
     public static final Trick BASIC_BOX_20_SAME8 = new Trick(TrickType.SAME8, ItemData.BASIC_BOX, 20, ItemData.MAGIC_BOX, 1);
     public static final Trick BASIC_BOX_20_SAME9 = new Trick(TrickType.SAME9, ItemData.BASIC_BOX, 20, ItemData.MAGIC_BOX, 2);
@@ -58,6 +60,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_2_20_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_2, 20, ItemData.ADVANCED_STEP, 3);
     public static final Trick BASIC_BOX_2_30_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_2, 30, ItemData.ADVANCED_STEP, 4);
     public static final Trick BASIC_BOX_2_50_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_2, 50, ItemData.MAGIC_BOX, 1);
+    public static final Trick BASIC_BOX_2_100_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_2, 100, ItemData.MAGIC_BOX, 3);
     public static final Trick BASIC_BOX_2_DISORDER_123 = new Trick(TrickType.DISORDER_123, ItemData.BASIC_BOX_2, 6, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_2_DISORDER_1234 = new Trick(TrickType.DISORDER_1234, ItemData.BASIC_BOX_2, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_2_DISORDER_222_33_15 = new Trick(TrickType.DISORDER_222_33_15, ItemData.BASIC_BOX_2, 6, ItemData.MAGIC_BOX, 1);
@@ -69,6 +72,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_2_SAME7 = new Trick(TrickType.SAME7, ItemData.BASIC_BOX_2, 10, ItemData.MAGIC_BOX, 12);
     public static final Trick BASIC_BOX_2_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_2, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_2_20_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_2, 20, ItemData.MAGIC_BOX, 2);
+    public static final Trick BASIC_BOX_2_100_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_2, 100, ItemData.MAGIC_BOX, 32);
     public static final Trick BASIC_BOX_2_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.BASIC_BOX_2, 20, ItemData.ADVANCED_STEP, 3);
     public static final Trick BASIC_BOX_2_20_SAME8 = new Trick(TrickType.SAME8, ItemData.BASIC_BOX_2, 20, ItemData.MAGIC_BOX, 1);
     public static final Trick BASIC_BOX_2_20_SAME9 = new Trick(TrickType.SAME9, ItemData.BASIC_BOX_2, 20, ItemData.MAGIC_BOX, 2);
@@ -90,6 +94,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_C_20_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_C, 20, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_C_30_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_C, 30, ItemData.ADVANCED_STEP, 4);
     public static final Trick BASIC_BOX_C_50_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_C, 50, ItemData.MAGIC_BOX, 1);
+    public static final Trick BASIC_BOX_C_100_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_C, 100, ItemData.MAGIC_BOX, 3);
     public static final Trick BASIC_BOX_C_DISORDER_123 = new Trick(TrickType.DISORDER_123, ItemData.BASIC_BOX_C, 6, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_C_DISORDER_1234 = new Trick(TrickType.DISORDER_1234, ItemData.BASIC_BOX_C, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_C_DISORDER_222_33_15 = new Trick(TrickType.DISORDER_222_33_15, ItemData.BASIC_BOX_C, 6, ItemData.MAGIC_BOX, 1);
@@ -101,6 +106,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_C_SAME7 = new Trick(TrickType.SAME7, ItemData.BASIC_BOX_C, 10, ItemData.MAGIC_BOX, 12);
     public static final Trick BASIC_BOX_C_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_C, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_C_20_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_C, 20, ItemData.MAGIC_BOX, 2);
+    public static final Trick BASIC_BOX_C_100_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_C, 100, ItemData.MAGIC_BOX, 29);
     public static final Trick BASIC_BOX_C_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.BASIC_BOX_C, 20, ItemData.ADVANCED_STEP, 3);
     public static final Trick BASIC_BOX_C_20_SAME8 = new Trick(TrickType.SAME8, ItemData.BASIC_BOX_C, 20, ItemData.MAGIC_BOX, 1);
     public static final Trick BASIC_BOX_C_20_SAME9 = new Trick(TrickType.SAME9, ItemData.BASIC_BOX_C, 20, ItemData.MAGIC_BOX, 2);
@@ -115,6 +121,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_M_EXTREME = new Trick(TrickType.EXTREME_10K, ItemData.BASIC_BOX_M, 10, ItemData.MAGIC_BOX, 2);
     public static final Trick BASIC_BOX_M_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_M, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_M_20_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_M, 20, ItemData.MAGIC_BOX, 2);
+    public static final Trick BASIC_BOX_M_100_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_M, 100, ItemData.MAGIC_BOX, 14);
     public static final Trick BASIC_BOX_M_DIFF_3 = new Trick(TrickType.DIFF3, ItemData.BASIC_BOX_M, 1, ItemData.ADVANCED_STEP, 1);
     public static final Trick BASIC_BOX_M_DIFF_4 = new Trick(TrickType.DIFF4, ItemData.BASIC_BOX_M, 1, ItemData.MAGIC_BOX, 1);
 
@@ -129,6 +136,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_S_20_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_S, 20, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_S_30_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_S, 30, ItemData.ADVANCED_STEP, 4);
     public static final Trick BASIC_BOX_S_50_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_S, 50, ItemData.MAGIC_BOX, 1);
+    public static final Trick BASIC_BOX_S_100_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_S, 100, ItemData.MAGIC_BOX, 3);
     public static final Trick BASIC_BOX_S_DISORDER_123 = new Trick(TrickType.DISORDER_123, ItemData.BASIC_BOX_S, 6, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_S_DISORDER_1234 = new Trick(TrickType.DISORDER_1234, ItemData.BASIC_BOX_S, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_S_DISORDER_222_33_15 = new Trick(TrickType.DISORDER_222_33_15, ItemData.BASIC_BOX_S, 6, ItemData.MAGIC_BOX, 1);
@@ -140,6 +148,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_S_SAME7 = new Trick(TrickType.SAME7, ItemData.BASIC_BOX_S, 10, ItemData.MAGIC_BOX, 12);
     public static final Trick BASIC_BOX_S_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_S, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_S_20_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_S, 20, ItemData.MAGIC_BOX, 2);
+    public static final Trick BASIC_BOX_S_100_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_S, 100, ItemData.MAGIC_BOX, 29);
     public static final Trick BASIC_BOX_S_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.BASIC_BOX_S, 20, ItemData.ADVANCED_STEP, 3);
     public static final Trick BASIC_BOX_S_20_SAME8 = new Trick(TrickType.SAME8, ItemData.BASIC_BOX_S, 20, ItemData.MAGIC_BOX, 1);
     public static final Trick BASIC_BOX_S_20_SAME9 = new Trick(TrickType.SAME9, ItemData.BASIC_BOX_S, 20, ItemData.MAGIC_BOX, 2);
@@ -161,6 +170,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_P_20_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_P, 20, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_P_30_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_P, 30, ItemData.ADVANCED_STEP, 4);
     public static final Trick BASIC_BOX_P_50_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_P, 50, ItemData.MAGIC_BOX, 1);
+    public static final Trick BASIC_BOX_P_100_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_P, 100, ItemData.MAGIC_BOX, 3);
     public static final Trick BASIC_BOX_P_DISORDER_123 = new Trick(TrickType.DISORDER_123, ItemData.BASIC_BOX_P, 6, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_P_DISORDER_1234 = new Trick(TrickType.DISORDER_1234, ItemData.BASIC_BOX_P, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_P_DISORDER_222_33_15 = new Trick(TrickType.DISORDER_222_33_15, ItemData.BASIC_BOX_P, 6, ItemData.MAGIC_BOX, 1);
@@ -172,6 +182,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_P_SAME7 = new Trick(TrickType.SAME7, ItemData.BASIC_BOX_P, 10, ItemData.MAGIC_BOX, 12);
     public static final Trick BASIC_BOX_P_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_P, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_P_20_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_P, 20, ItemData.MAGIC_BOX, 2);
+    public static final Trick BASIC_BOX_P_100_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_P, 100, ItemData.MAGIC_BOX, 29);
     public static final Trick BASIC_BOX_P_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.BASIC_BOX_P, 20, ItemData.ADVANCED_STEP, 3);
     public static final Trick BASIC_BOX_P_20_SAME8 = new Trick(TrickType.SAME8, ItemData.BASIC_BOX_P, 20, ItemData.MAGIC_BOX, 1);
     public static final Trick BASIC_BOX_P_20_SAME9 = new Trick(TrickType.SAME9, ItemData.BASIC_BOX_P, 20, ItemData.MAGIC_BOX, 2);
@@ -193,6 +204,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_W_20_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_W, 20, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_W_30_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_W, 30, ItemData.ADVANCED_STEP, 4);
     public static final Trick BASIC_BOX_W_50_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_W, 50, ItemData.MAGIC_BOX, 1);
+    public static final Trick BASIC_BOX_W_100_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_W, 100, ItemData.MAGIC_BOX, 3);
     public static final Trick BASIC_BOX_W_DISORDER_123 = new Trick(TrickType.DISORDER_123, ItemData.BASIC_BOX_W, 6, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_W_DISORDER_1234 = new Trick(TrickType.DISORDER_1234, ItemData.BASIC_BOX_W, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_W_DISORDER_222_33_15 = new Trick(TrickType.DISORDER_222_33_15, ItemData.BASIC_BOX_W, 6, ItemData.MAGIC_BOX, 1);
@@ -204,6 +216,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_W_SAME7 = new Trick(TrickType.SAME7, ItemData.BASIC_BOX_W, 10, ItemData.MAGIC_BOX, 12);
     public static final Trick BASIC_BOX_W_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_W, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_W_20_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_W, 20, ItemData.MAGIC_BOX, 2);
+    public static final Trick BASIC_BOX_W_100_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_W, 100, ItemData.MAGIC_BOX, 29);
     public static final Trick BASIC_BOX_W_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.BASIC_BOX_W, 20, ItemData.ADVANCED_STEP, 3);
     public static final Trick BASIC_BOX_W_20_SAME8 = new Trick(TrickType.SAME8, ItemData.BASIC_BOX_W, 20, ItemData.MAGIC_BOX, 1);
     public static final Trick BASIC_BOX_W_20_SAME9 = new Trick(TrickType.SAME9, ItemData.BASIC_BOX_W, 20, ItemData.MAGIC_BOX, 2);
@@ -225,6 +238,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_O_20_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_O, 20, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_O_30_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_O, 30, ItemData.ADVANCED_STEP, 4);
     public static final Trick BASIC_BOX_O_50_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_O, 50, ItemData.MAGIC_BOX, 1);
+    public static final Trick BASIC_BOX_O_100_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_O, 100, ItemData.MAGIC_BOX, 3);
     public static final Trick BASIC_BOX_O_DISORDER_123 = new Trick(TrickType.DISORDER_123, ItemData.BASIC_BOX_O, 6, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_O_DISORDER_1234 = new Trick(TrickType.DISORDER_1234, ItemData.BASIC_BOX_O, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_O_DISORDER_222_33_15 = new Trick(TrickType.DISORDER_222_33_15, ItemData.BASIC_BOX_O, 6, ItemData.MAGIC_BOX, 1);
@@ -236,6 +250,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_O_SAME7 = new Trick(TrickType.SAME7, ItemData.BASIC_BOX_O, 10, ItemData.MAGIC_BOX, 12);
     public static final Trick BASIC_BOX_O_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_O, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_O_20_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_O, 20, ItemData.MAGIC_BOX, 2);
+    public static final Trick BASIC_BOX_O_100_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_O, 100, ItemData.MAGIC_BOX, 29);
     public static final Trick BASIC_BOX_O_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.BASIC_BOX_O, 20, ItemData.ADVANCED_STEP, 3);
     public static final Trick BASIC_BOX_O_20_SAME8 = new Trick(TrickType.SAME8, ItemData.BASIC_BOX_O, 20, ItemData.MAGIC_BOX, 1);
     public static final Trick BASIC_BOX_O_20_SAME9 = new Trick(TrickType.SAME9, ItemData.BASIC_BOX_O, 20, ItemData.MAGIC_BOX, 2);
@@ -257,6 +272,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_N_20_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_N, 20, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_N_30_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_N, 30, ItemData.ADVANCED_STEP, 4);
     public static final Trick BASIC_BOX_N_50_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_N, 50, ItemData.MAGIC_BOX, 1);
+    public static final Trick BASIC_BOX_N_100_NO_10K = new Trick(TrickType.NO_10K, ItemData.BASIC_BOX_N, 100, ItemData.MAGIC_BOX, 3);
     public static final Trick BASIC_BOX_N_DISORDER_123 = new Trick(TrickType.DISORDER_123, ItemData.BASIC_BOX_N, 6, ItemData.ADVANCED_STEP, 2);
     public static final Trick BASIC_BOX_N_DISORDER_1234 = new Trick(TrickType.DISORDER_1234, ItemData.BASIC_BOX_N, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_N_DISORDER_222_33_15 = new Trick(TrickType.DISORDER_222_33_15, ItemData.BASIC_BOX_N, 6, ItemData.MAGIC_BOX, 1);
@@ -268,6 +284,7 @@ public class TrickData {
     public static final Trick BASIC_BOX_N_SAME7 = new Trick(TrickType.SAME7, ItemData.BASIC_BOX_N, 10, ItemData.MAGIC_BOX, 12);
     public static final Trick BASIC_BOX_N_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_N, 10, ItemData.ADVANCED_STEP, 6);
     public static final Trick BASIC_BOX_N_20_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_N, 20, ItemData.MAGIC_BOX, 2);
+    public static final Trick BASIC_BOX_N_100_OOE = new Trick(TrickType.OOE, ItemData.BASIC_BOX_N, 100, ItemData.MAGIC_BOX, 29);
     public static final Trick BASIC_BOX_N_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.BASIC_BOX_N, 20, ItemData.ADVANCED_STEP, 3);
     public static final Trick BASIC_BOX_N_20_SAME8 = new Trick(TrickType.SAME8, ItemData.BASIC_BOX_N, 20, ItemData.MAGIC_BOX, 1);
     public static final Trick BASIC_BOX_N_20_SAME9 = new Trick(TrickType.SAME9, ItemData.BASIC_BOX_N, 20, ItemData.MAGIC_BOX, 2);
@@ -295,6 +312,7 @@ public class TrickData {
     public static final Trick REGULAR_BOX_SAME7 = new Trick(TrickType.SAME7, ItemData.REGULAR_BOX, 10, ItemData.MAGIC_BOX, 48);
     public static final Trick REGULAR_BOX_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_20_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX, 20, ItemData.MAGIC_BOX, 21);
+    public static final Trick REGULAR_BOX_100_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX, 100, ItemData.MAGIC_BOX, 609);
     public static final Trick REGULAR_BOX_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.REGULAR_BOX, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_20_SAME8 = new Trick(TrickType.SAME8, ItemData.REGULAR_BOX, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_20_SAME9 = new Trick(TrickType.SAME9, ItemData.REGULAR_BOX, 20, ItemData.MAGIC_BOX, 9);
@@ -304,9 +322,12 @@ public class TrickData {
     public static final Trick REGULAR_BOX_1_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX, 1, ItemData.ADVANCED_STEP, 50);
     public static final Trick REGULAR_BOX_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_EXTREME_2 = new Trick(TrickType.EXTREME_100K_2, ItemData.REGULAR_BOX, 10, ItemData.MAGIC_BOX, 62);
+    public static final Trick REGULAR_BOX_100_EXTREME_01 = new Trick(TrickType.AT_MOST_1_100K, ItemData.REGULAR_BOX, 100, ItemData.MAGIC_BOX, 25);
+    public static final Trick REGULAR_BOX_100_EXTREME_3 = new Trick(TrickType.EXTREME_100K_3, ItemData.REGULAR_BOX, 100, ItemData.MAGIC_BOX, 31);
     public static final Trick REGULAR_BOX_20_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX, 20, ItemData.ADVANCED_STEP, 30);
     public static final Trick REGULAR_BOX_30_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX, 30, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_50_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX, 50, ItemData.MAGIC_BOX, 14);
+    public static final Trick REGULAR_BOX_100_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX, 100, ItemData.MAGIC_BOX, 75);
     public static final Trick REGULAR_BOX_DIFF3 = new Trick(TrickType.DIFF3, ItemData.REGULAR_BOX, 3, ItemData.ADVANCED_STEP, 7);
     public static final Trick REGULAR_BOX_DIFF3_10K = new Trick(TrickType.DIFF3_10K, ItemData.REGULAR_BOX, 3, ItemData.ADVANCED_STEP, 15);
     public static final Trick REGULAR_BOX_DIFF3_10K_WOM = new Trick(TrickType.DIFF3_10K_WOM, ItemData.REGULAR_BOX, 3, ItemData.ADVANCED_STEP, 23);
@@ -332,6 +353,7 @@ public class TrickData {
     public static final Trick REGULAR_BOX_2_SAME7 = new Trick(TrickType.SAME7, ItemData.REGULAR_BOX_2, 10, ItemData.MAGIC_BOX, 75);
     public static final Trick REGULAR_BOX_2_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_2, 10, ItemData.MAGIC_BOX, 7);
     public static final Trick REGULAR_BOX_2_20_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_2, 20, ItemData.MAGIC_BOX, 31);
+    public static final Trick REGULAR_BOX_2_100_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_2, 100, ItemData.MAGIC_BOX, 2319);
     public static final Trick REGULAR_BOX_2_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.REGULAR_BOX_2, 20, ItemData.ADVANCED_STEP, 31);
     public static final Trick REGULAR_BOX_2_20_SAME8 = new Trick(TrickType.SAME8, ItemData.REGULAR_BOX_2, 20, ItemData.MAGIC_BOX, 6);
     public static final Trick REGULAR_BOX_2_20_SAME9 = new Trick(TrickType.SAME9, ItemData.REGULAR_BOX_2, 20, ItemData.MAGIC_BOX, 13);
@@ -341,9 +363,12 @@ public class TrickData {
     public static final Trick REGULAR_BOX_2_1_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_2, 1, ItemData.ADVANCED_STEP, 50);
     public static final Trick REGULAR_BOX_2_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_2, 10, ItemData.ADVANCED_STEP, 55);
     public static final Trick REGULAR_BOX_2_EXTREME_2 = new Trick(TrickType.EXTREME_100K_2, ItemData.REGULAR_BOX_2, 10, ItemData.MAGIC_BOX, 62);
+    public static final Trick REGULAR_BOX_2_100_EXTREME_01 = new Trick(TrickType.AT_MOST_1_100K, ItemData.REGULAR_BOX_2, 100, ItemData.MAGIC_BOX, 25);
+    public static final Trick REGULAR_BOX_2_100_EXTREME_3 = new Trick(TrickType.EXTREME_100K_3, ItemData.REGULAR_BOX_2, 100, ItemData.MAGIC_BOX, 31);
     public static final Trick REGULAR_BOX_2_20_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_2, 20, ItemData.ADVANCED_STEP, 30);
     public static final Trick REGULAR_BOX_2_30_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_2, 30, ItemData.ADVANCED_STEP, 55);
     public static final Trick REGULAR_BOX_2_50_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_2, 50, ItemData.MAGIC_BOX, 14);
+    public static final Trick REGULAR_BOX_2_100_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_2, 100, ItemData.MAGIC_BOX, 75);
     public static final Trick REGULAR_BOX_2_DIFF3 = new Trick(TrickType.DIFF3, ItemData.REGULAR_BOX_2, 3, ItemData.ADVANCED_STEP, 6);
     public static final Trick REGULAR_BOX_2_DIFF3_10K = new Trick(TrickType.DIFF3_10K, ItemData.REGULAR_BOX_2, 3, ItemData.ADVANCED_STEP, 18);
     public static final Trick REGULAR_BOX_2_DIFF3_10K_WOM = new Trick(TrickType.DIFF3_10K_WOM, ItemData.REGULAR_BOX_2, 3, ItemData.ADVANCED_STEP, 28);
@@ -370,6 +395,7 @@ public class TrickData {
     public static final Trick REGULAR_BOX_C_SAME7 = new Trick(TrickType.SAME7, ItemData.REGULAR_BOX_C, 10, ItemData.MAGIC_BOX, 48);
     public static final Trick REGULAR_BOX_C_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_C, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_C_20_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_C, 20, ItemData.MAGIC_BOX, 21);
+    public static final Trick REGULAR_BOX_C_100_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_C, 100, ItemData.MAGIC_BOX, 609);
     public static final Trick REGULAR_BOX_C_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.REGULAR_BOX_C, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_C_20_SAME8 = new Trick(TrickType.SAME8, ItemData.REGULAR_BOX_C, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_C_20_SAME9 = new Trick(TrickType.SAME9, ItemData.REGULAR_BOX_C, 20, ItemData.MAGIC_BOX, 9);
@@ -379,9 +405,12 @@ public class TrickData {
     public static final Trick REGULAR_BOX_C_1_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_C, 1, ItemData.ADVANCED_STEP, 50);
     public static final Trick REGULAR_BOX_C_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_C, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_C_EXTREME_2 = new Trick(TrickType.EXTREME_100K_2, ItemData.REGULAR_BOX_C, 10, ItemData.MAGIC_BOX, 62);
+    public static final Trick REGULAR_BOX_C_100_EXTREME_01 = new Trick(TrickType.AT_MOST_1_100K, ItemData.REGULAR_BOX_C, 100, ItemData.MAGIC_BOX, 25);
+    public static final Trick REGULAR_BOX_C_100_EXTREME_3 = new Trick(TrickType.EXTREME_100K_3, ItemData.REGULAR_BOX_C, 100, ItemData.MAGIC_BOX, 31);
     public static final Trick REGULAR_BOX_C_20_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_C, 20, ItemData.ADVANCED_STEP, 30);
     public static final Trick REGULAR_BOX_C_30_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_C, 30, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_C_50_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_C, 50, ItemData.MAGIC_BOX, 14);
+    public static final Trick REGULAR_BOX_C_100_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_C, 100, ItemData.MAGIC_BOX, 75);
     public static final Trick REGULAR_BOX_C_DIFF3 = new Trick(TrickType.DIFF3, ItemData.REGULAR_BOX_C, 3, ItemData.ADVANCED_STEP, 7);
     public static final Trick REGULAR_BOX_C_DIFF3_10K = new Trick(TrickType.DIFF3_10K, ItemData.REGULAR_BOX_C, 3, ItemData.ADVANCED_STEP, 15);
     public static final Trick REGULAR_BOX_C_DIFF3_10K_WOM = new Trick(TrickType.DIFF3_10K_WOM, ItemData.REGULAR_BOX_C, 3, ItemData.ADVANCED_STEP, 23);
@@ -403,8 +432,12 @@ public class TrickData {
     public static final Trick REGULAR_BOX_M_SAME7 = new Trick(TrickType.SAME7, ItemData.REGULAR_BOX_M, 10, ItemData.MAGIC_BOX, 73);
     public static final Trick REGULAR_BOX_M_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_M, 10, ItemData.ADVANCED_STEP, 62);
     public static final Trick REGULAR_BOX_M_20_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_M, 20, ItemData.MAGIC_BOX, 18);
+    public static final Trick REGULAR_BOX_M_100_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_M, 100, ItemData.MAGIC_BOX, 411);
     public static final Trick REGULAR_BOX_M_ALL10K = new Trick(TrickType.ALL10K, ItemData.REGULAR_BOX_M, 10, ItemData.ADVANCED_STEP, 31);
     public static final Trick REGULAR_BOX_M_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_M, 10, ItemData.MAGIC_BOX, 10);
+    public static final Trick REGULAR_BOX_M_100_EXTREME_01 = new Trick(TrickType.AT_MOST_1_100K, ItemData.REGULAR_BOX_M, 100, ItemData.MAGIC_BOX, 14);
+    public static final Trick REGULAR_BOX_M_100_EXTREME_3 = new Trick(TrickType.EXTREME_100K_3, ItemData.REGULAR_BOX_M, 100, ItemData.MAGIC_BOX, 126);
+    public static final Trick REGULAR_BOX_M_100_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_M, 100, ItemData.MAGIC_BOX, 27);
     public static final Trick REGULAR_BOX_M_DIFF3 = new Trick(TrickType.DIFF3, ItemData.REGULAR_BOX_M, 3, ItemData.ADVANCED_STEP, 7);
     public static final Trick REGULAR_BOX_M_DIFF3_10K = new Trick(TrickType.DIFF3_10K, ItemData.REGULAR_BOX_M, 3, ItemData.ADVANCED_STEP, 11);
     public static final Trick REGULAR_BOX_M_DIFF3_VALUE = new Trick(TrickType.DIFF3_VALUE, ItemData.REGULAR_BOX_M, 1, ItemData.MAGIC_BOX, 35);
@@ -426,6 +459,7 @@ public class TrickData {
     public static final Trick REGULAR_BOX_S_SAME7 = new Trick(TrickType.SAME7, ItemData.REGULAR_BOX_S, 10, ItemData.MAGIC_BOX, 48);
     public static final Trick REGULAR_BOX_S_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_S, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_S_20_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_S, 20, ItemData.MAGIC_BOX, 21);
+    public static final Trick REGULAR_BOX_S_100_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_S, 100, ItemData.MAGIC_BOX, 609);
     public static final Trick REGULAR_BOX_S_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.REGULAR_BOX_S, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_S_20_SAME8 = new Trick(TrickType.SAME8, ItemData.REGULAR_BOX_S, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_S_20_SAME9 = new Trick(TrickType.SAME9, ItemData.REGULAR_BOX_S, 20, ItemData.MAGIC_BOX, 9);
@@ -435,9 +469,12 @@ public class TrickData {
     public static final Trick REGULAR_BOX_S_1_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_S, 1, ItemData.ADVANCED_STEP, 50);
     public static final Trick REGULAR_BOX_S_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_S, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_S_EXTREME_2 = new Trick(TrickType.EXTREME_100K_2, ItemData.REGULAR_BOX_S, 10, ItemData.MAGIC_BOX, 62);
+    public static final Trick REGULAR_BOX_S_100_EXTREME_01 = new Trick(TrickType.AT_MOST_1_100K, ItemData.REGULAR_BOX_S, 100, ItemData.MAGIC_BOX, 25);
+    public static final Trick REGULAR_BOX_S_100_EXTREME_3 = new Trick(TrickType.EXTREME_100K_3, ItemData.REGULAR_BOX_S, 100, ItemData.MAGIC_BOX, 31);
     public static final Trick REGULAR_BOX_S_20_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_S, 20, ItemData.ADVANCED_STEP, 30);
     public static final Trick REGULAR_BOX_S_30_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_S, 30, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_S_50_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_S, 50, ItemData.MAGIC_BOX, 14);
+    public static final Trick REGULAR_BOX_S_100_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_S, 100, ItemData.MAGIC_BOX, 75);
     public static final Trick REGULAR_BOX_S_DIFF3 = new Trick(TrickType.DIFF3, ItemData.REGULAR_BOX_S, 3, ItemData.ADVANCED_STEP, 7);
     public static final Trick REGULAR_BOX_S_DIFF3_10K = new Trick(TrickType.DIFF3_10K, ItemData.REGULAR_BOX_S, 3, ItemData.ADVANCED_STEP, 15);
     public static final Trick REGULAR_BOX_S_DIFF3_10K_WOM = new Trick(TrickType.DIFF3_10K_WOM, ItemData.REGULAR_BOX_S, 3, ItemData.ADVANCED_STEP, 23);
@@ -464,6 +501,7 @@ public class TrickData {
     public static final Trick REGULAR_BOX_P_SAME7 = new Trick(TrickType.SAME7, ItemData.REGULAR_BOX_P, 10, ItemData.MAGIC_BOX, 48);
     public static final Trick REGULAR_BOX_P_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_P, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_P_20_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_P, 20, ItemData.MAGIC_BOX, 21);
+    public static final Trick REGULAR_BOX_P_100_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_P, 100, ItemData.MAGIC_BOX, 609);
     public static final Trick REGULAR_BOX_P_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.REGULAR_BOX_P, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_P_20_SAME8 = new Trick(TrickType.SAME8, ItemData.REGULAR_BOX_P, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_P_20_SAME9 = new Trick(TrickType.SAME9, ItemData.REGULAR_BOX_P, 20, ItemData.MAGIC_BOX, 9);
@@ -473,9 +511,12 @@ public class TrickData {
     public static final Trick REGULAR_BOX_P_1_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_P, 1, ItemData.ADVANCED_STEP, 50);
     public static final Trick REGULAR_BOX_P_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_P, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_P_EXTREME_2 = new Trick(TrickType.EXTREME_100K_2, ItemData.REGULAR_BOX_P, 10, ItemData.MAGIC_BOX, 62);
+    public static final Trick REGULAR_BOX_P_100_EXTREME_01 = new Trick(TrickType.AT_MOST_1_100K, ItemData.REGULAR_BOX_P, 100, ItemData.MAGIC_BOX, 25);
+    public static final Trick REGULAR_BOX_P_100_EXTREME_3 = new Trick(TrickType.EXTREME_100K_3, ItemData.REGULAR_BOX_P, 100, ItemData.MAGIC_BOX, 31);
     public static final Trick REGULAR_BOX_P_20_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_P, 20, ItemData.ADVANCED_STEP, 30);
     public static final Trick REGULAR_BOX_P_30_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_P, 30, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_P_50_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_P, 50, ItemData.MAGIC_BOX, 14);
+    public static final Trick REGULAR_BOX_P_100_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_P, 100, ItemData.MAGIC_BOX, 75);
     public static final Trick REGULAR_BOX_P_DIFF3 = new Trick(TrickType.DIFF3, ItemData.REGULAR_BOX_P, 3, ItemData.ADVANCED_STEP, 7);
     public static final Trick REGULAR_BOX_P_DIFF3_10K = new Trick(TrickType.DIFF3_10K, ItemData.REGULAR_BOX_P, 3, ItemData.ADVANCED_STEP, 15);
     public static final Trick REGULAR_BOX_P_DIFF3_10K_WOM = new Trick(TrickType.DIFF3_10K_WOM, ItemData.REGULAR_BOX_P, 3, ItemData.ADVANCED_STEP, 23);
@@ -502,6 +543,7 @@ public class TrickData {
     public static final Trick REGULAR_BOX_W_SAME7 = new Trick(TrickType.SAME7, ItemData.REGULAR_BOX_W, 10, ItemData.MAGIC_BOX, 48);
     public static final Trick REGULAR_BOX_W_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_W, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_W_20_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_W, 20, ItemData.MAGIC_BOX, 21);
+    public static final Trick REGULAR_BOX_W_100_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_W, 100, ItemData.MAGIC_BOX, 609);
     public static final Trick REGULAR_BOX_W_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.REGULAR_BOX_W, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_W_20_SAME8 = new Trick(TrickType.SAME8, ItemData.REGULAR_BOX_W, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_W_20_SAME9 = new Trick(TrickType.SAME9, ItemData.REGULAR_BOX_W, 20, ItemData.MAGIC_BOX, 9);
@@ -511,9 +553,12 @@ public class TrickData {
     public static final Trick REGULAR_BOX_W_1_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_W, 1, ItemData.ADVANCED_STEP, 50);
     public static final Trick REGULAR_BOX_W_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_W, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_W_EXTREME_2 = new Trick(TrickType.EXTREME_100K_2, ItemData.REGULAR_BOX_W, 10, ItemData.MAGIC_BOX, 62);
+    public static final Trick REGULAR_BOX_W_100_EXTREME_01 = new Trick(TrickType.AT_MOST_1_100K, ItemData.REGULAR_BOX_W, 100, ItemData.MAGIC_BOX, 25);
+    public static final Trick REGULAR_BOX_W_100_EXTREME_3 = new Trick(TrickType.EXTREME_100K_3, ItemData.REGULAR_BOX_W, 100, ItemData.MAGIC_BOX, 31);
     public static final Trick REGULAR_BOX_W_20_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_W, 20, ItemData.ADVANCED_STEP, 30);
     public static final Trick REGULAR_BOX_W_30_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_W, 30, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_W_50_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_W, 50, ItemData.MAGIC_BOX, 14);
+    public static final Trick REGULAR_BOX_W_100_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_W, 100, ItemData.MAGIC_BOX, 75);
     public static final Trick REGULAR_BOX_W_DIFF3 = new Trick(TrickType.DIFF3, ItemData.REGULAR_BOX_W, 3, ItemData.ADVANCED_STEP, 7);
     public static final Trick REGULAR_BOX_W_DIFF3_10K = new Trick(TrickType.DIFF3_10K, ItemData.REGULAR_BOX_W, 3, ItemData.ADVANCED_STEP, 15);
     public static final Trick REGULAR_BOX_W_DIFF3_10K_WOM = new Trick(TrickType.DIFF3_10K_WOM, ItemData.REGULAR_BOX_W, 3, ItemData.ADVANCED_STEP, 23);
@@ -540,6 +585,7 @@ public class TrickData {
     public static final Trick REGULAR_BOX_O_SAME7 = new Trick(TrickType.SAME7, ItemData.REGULAR_BOX_O, 10, ItemData.MAGIC_BOX, 48);
     public static final Trick REGULAR_BOX_O_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_O, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_O_20_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_O, 20, ItemData.MAGIC_BOX, 21);
+    public static final Trick REGULAR_BOX_O_100_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_O, 100, ItemData.MAGIC_BOX, 609);
     public static final Trick REGULAR_BOX_O_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.REGULAR_BOX_O, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_O_20_SAME8 = new Trick(TrickType.SAME8, ItemData.REGULAR_BOX_O, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_O_20_SAME9 = new Trick(TrickType.SAME9, ItemData.REGULAR_BOX_O, 20, ItemData.MAGIC_BOX, 9);
@@ -549,9 +595,12 @@ public class TrickData {
     public static final Trick REGULAR_BOX_O_1_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_O, 1, ItemData.ADVANCED_STEP, 50);
     public static final Trick REGULAR_BOX_O_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_O, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_O_EXTREME_2 = new Trick(TrickType.EXTREME_100K_2, ItemData.REGULAR_BOX_O, 10, ItemData.MAGIC_BOX, 62);
+    public static final Trick REGULAR_BOX_O_100_EXTREME_01 = new Trick(TrickType.AT_MOST_1_100K, ItemData.REGULAR_BOX_O, 100, ItemData.MAGIC_BOX, 25);
+    public static final Trick REGULAR_BOX_O_100_EXTREME_3 = new Trick(TrickType.EXTREME_100K_3, ItemData.REGULAR_BOX_O, 100, ItemData.MAGIC_BOX, 31);
     public static final Trick REGULAR_BOX_O_20_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_O, 20, ItemData.ADVANCED_STEP, 30);
     public static final Trick REGULAR_BOX_O_30_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_O, 30, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_O_50_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_O, 50, ItemData.MAGIC_BOX, 14);
+    public static final Trick REGULAR_BOX_O_100_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_O, 100, ItemData.MAGIC_BOX, 75);
     public static final Trick REGULAR_BOX_O_DIFF3 = new Trick(TrickType.DIFF3, ItemData.REGULAR_BOX_O, 3, ItemData.ADVANCED_STEP, 7);
     public static final Trick REGULAR_BOX_O_DIFF3_10K = new Trick(TrickType.DIFF3_10K, ItemData.REGULAR_BOX_O, 3, ItemData.ADVANCED_STEP, 15);
     public static final Trick REGULAR_BOX_O_DIFF3_10K_WOM = new Trick(TrickType.DIFF3_10K_WOM, ItemData.REGULAR_BOX_O, 3, ItemData.ADVANCED_STEP, 23);
@@ -578,6 +627,7 @@ public class TrickData {
     public static final Trick REGULAR_BOX_N_SAME7 = new Trick(TrickType.SAME7, ItemData.REGULAR_BOX_N, 10, ItemData.MAGIC_BOX, 48);
     public static final Trick REGULAR_BOX_N_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_N, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_N_20_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_N, 20, ItemData.MAGIC_BOX, 21);
+    public static final Trick REGULAR_BOX_N_100_OOE = new Trick(TrickType.OOE, ItemData.REGULAR_BOX_N, 100, ItemData.MAGIC_BOX, 609);
     public static final Trick REGULAR_BOX_N_20_SAME7_BELOW = new Trick(TrickType.SAME7_BELOW, ItemData.REGULAR_BOX_N, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_N_20_SAME8 = new Trick(TrickType.SAME8, ItemData.REGULAR_BOX_N, 20, ItemData.ADVANCED_STEP, 40);
     public static final Trick REGULAR_BOX_N_20_SAME9 = new Trick(TrickType.SAME9, ItemData.REGULAR_BOX_N, 20, ItemData.MAGIC_BOX, 9);
@@ -587,9 +637,12 @@ public class TrickData {
     public static final Trick REGULAR_BOX_N_1_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_N, 1, ItemData.ADVANCED_STEP, 50);
     public static final Trick REGULAR_BOX_N_EXTREME = new Trick(TrickType.EXTREME_100K, ItemData.REGULAR_BOX_N, 10, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_N_EXTREME_2 = new Trick(TrickType.EXTREME_100K_2, ItemData.REGULAR_BOX_N, 10, ItemData.MAGIC_BOX, 62);
+    public static final Trick REGULAR_BOX_N_100_EXTREME_01 = new Trick(TrickType.AT_MOST_1_100K, ItemData.REGULAR_BOX_N, 100, ItemData.MAGIC_BOX, 25);
+    public static final Trick REGULAR_BOX_N_100_EXTREME_3 = new Trick(TrickType.EXTREME_100K_3, ItemData.REGULAR_BOX_N, 100, ItemData.MAGIC_BOX, 31);
     public static final Trick REGULAR_BOX_N_20_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_N, 20, ItemData.ADVANCED_STEP, 30);
     public static final Trick REGULAR_BOX_N_30_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_N, 30, ItemData.MAGIC_BOX, 5);
     public static final Trick REGULAR_BOX_N_50_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_N, 50, ItemData.MAGIC_BOX, 14);
+    public static final Trick REGULAR_BOX_N_100_NO_100K = new Trick(TrickType.NO_100K, ItemData.REGULAR_BOX_N, 100, ItemData.MAGIC_BOX, 75);
     public static final Trick REGULAR_BOX_N_DIFF3 = new Trick(TrickType.DIFF3, ItemData.REGULAR_BOX_N, 3, ItemData.ADVANCED_STEP, 7);
     public static final Trick REGULAR_BOX_N_DIFF3_10K = new Trick(TrickType.DIFF3_10K, ItemData.REGULAR_BOX_N, 3, ItemData.ADVANCED_STEP, 15);
     public static final Trick REGULAR_BOX_N_DIFF3_10K_WOM = new Trick(TrickType.DIFF3_10K_WOM, ItemData.REGULAR_BOX_N, 3, ItemData.ADVANCED_STEP, 23);
@@ -999,6 +1052,9 @@ public class TrickData {
     public static final Trick DELUXE_BOX_20_SAME9 = new Trick(TrickType.SAME9, ItemData.DELUXE_BOX, 20, ItemData.ADVANCED_STEP, 1138);
     public static final Trick DELUXE_BOX_20_SAME10 = new Trick(TrickType.SAME10, ItemData.DELUXE_BOX, 20, ItemData.MAGIC_BOX, 219);
     public static final Trick DELUXE_BOX_3_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX, 3, ItemData.ADVANCED_STEP, 233);
+    public static final Trick DELUXE_BOX_4_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX, 4, ItemData.ADVANCED_STEP, 444);
+    public static final Trick DELUXE_BOX_5_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX, 5, ItemData.ADVANCED_STEP, 793);
+    public static final Trick DELUXE_BOX_6_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX, 6, ItemData.MAGIC_BOX, 136);
     public static final Trick DELUXE_BOX_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX, 10, ItemData.MAGIC_BOX, 944);
     public static final Trick DELUXE_BOX_SAME2_52 = new Trick(TrickType.SAME2_52, ItemData.DELUXE_BOX, 2, ItemData.MAGIC_BOX, 152);
     public static final Trick DELUXE_BOX_1_EXTREME_500K = new Trick(TrickType.EXTREME_500K, ItemData.DELUXE_BOX, 1, ItemData.ADVANCED_STEP, 533);
@@ -1034,6 +1090,9 @@ public class TrickData {
     public static final Trick DELUXE_BOX_2_20_SAME9 = new Trick(TrickType.SAME9, ItemData.DELUXE_BOX_2, 20, ItemData.ADVANCED_STEP, 1139);
     public static final Trick DELUXE_BOX_2_20_SAME10 = new Trick(TrickType.SAME10, ItemData.DELUXE_BOX_2, 20, ItemData.MAGIC_BOX, 219);
     public static final Trick DELUXE_BOX_2_3_082 = new Trick(TrickType.NONE_82, ItemData.DELUXE_BOX_2, 3, ItemData.ADVANCED_STEP, 233);
+    public static final Trick DELUXE_BOX_2_4_082 = new Trick(TrickType.NONE_82, ItemData.DELUXE_BOX_2, 4, ItemData.ADVANCED_STEP, 444);
+    public static final Trick DELUXE_BOX_2_5_082 = new Trick(TrickType.NONE_82, ItemData.DELUXE_BOX_2, 5, ItemData.ADVANCED_STEP, 793);
+    public static final Trick DELUXE_BOX_2_6_082 = new Trick(TrickType.NONE_82, ItemData.DELUXE_BOX_2, 6, ItemData.MAGIC_BOX, 136);
     public static final Trick DELUXE_BOX_2_082 = new Trick(TrickType.NONE_82, ItemData.DELUXE_BOX_2, 10, ItemData.MAGIC_BOX, 944);
     public static final Trick DELUXE_BOX_2_SAME2_82 = new Trick(TrickType.SAME2_82, ItemData.DELUXE_BOX_2, 2, ItemData.MAGIC_BOX, 305);
     public static final Trick DELUXE_BOX_2_1_EXTREME_500K = new Trick(TrickType.EXTREME_500K, ItemData.DELUXE_BOX_2, 1, ItemData.ADVANCED_STEP, 533);
@@ -1069,6 +1128,9 @@ public class TrickData {
     public static final Trick DELUXE_BOX_S_20_SAME9 = new Trick(TrickType.SAME9, ItemData.DELUXE_BOX_S, 20, ItemData.ADVANCED_STEP, 1138);
     public static final Trick DELUXE_BOX_S_20_SAME10 = new Trick(TrickType.SAME10, ItemData.DELUXE_BOX_S, 20, ItemData.MAGIC_BOX, 219);
     public static final Trick DELUXE_BOX_S_3_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_S, 3, ItemData.ADVANCED_STEP, 233);
+    public static final Trick DELUXE_BOX_S_4_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_S, 4, ItemData.ADVANCED_STEP, 444);
+    public static final Trick DELUXE_BOX_S_5_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_S, 5, ItemData.ADVANCED_STEP, 793);
+    public static final Trick DELUXE_BOX_S_6_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_S, 6, ItemData.MAGIC_BOX, 136);
     public static final Trick DELUXE_BOX_S_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_S, 10, ItemData.MAGIC_BOX, 944);
     public static final Trick DELUXE_BOX_S_SAME2_52 = new Trick(TrickType.SAME2_52, ItemData.DELUXE_BOX_S, 2, ItemData.MAGIC_BOX, 152);
     public static final Trick DELUXE_BOX_S_1_EXTREME_500K = new Trick(TrickType.EXTREME_500K, ItemData.DELUXE_BOX_S, 1, ItemData.ADVANCED_STEP, 533);
@@ -1104,6 +1166,9 @@ public class TrickData {
     public static final Trick DELUXE_BOX_P_20_SAME9 = new Trick(TrickType.SAME9, ItemData.DELUXE_BOX_P, 20, ItemData.ADVANCED_STEP, 1138);
     public static final Trick DELUXE_BOX_P_20_SAME10 = new Trick(TrickType.SAME10, ItemData.DELUXE_BOX_P, 20, ItemData.MAGIC_BOX, 219);
     public static final Trick DELUXE_BOX_P_3_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_P, 3, ItemData.ADVANCED_STEP, 233);
+    public static final Trick DELUXE_BOX_P_4_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_P, 4, ItemData.ADVANCED_STEP, 444);
+    public static final Trick DELUXE_BOX_P_5_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_P, 5, ItemData.ADVANCED_STEP, 793);
+    public static final Trick DELUXE_BOX_P_6_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_P, 6, ItemData.MAGIC_BOX, 136);
     public static final Trick DELUXE_BOX_P_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_P, 10, ItemData.MAGIC_BOX, 944);
     public static final Trick DELUXE_BOX_P_SAME2_52 = new Trick(TrickType.SAME2_52, ItemData.DELUXE_BOX_P, 2, ItemData.MAGIC_BOX, 152);
     public static final Trick DELUXE_BOX_P_1_EXTREME_500K = new Trick(TrickType.EXTREME_500K, ItemData.DELUXE_BOX_P, 1, ItemData.ADVANCED_STEP, 533);
@@ -1139,6 +1204,9 @@ public class TrickData {
     public static final Trick DELUXE_BOX_W_20_SAME9 = new Trick(TrickType.SAME9, ItemData.DELUXE_BOX_W, 20, ItemData.ADVANCED_STEP, 1138);
     public static final Trick DELUXE_BOX_W_20_SAME10 = new Trick(TrickType.SAME10, ItemData.DELUXE_BOX_W, 20, ItemData.MAGIC_BOX, 219);
     public static final Trick DELUXE_BOX_W_3_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_W, 3, ItemData.ADVANCED_STEP, 233);
+    public static final Trick DELUXE_BOX_W_4_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_W, 4, ItemData.ADVANCED_STEP, 444);
+    public static final Trick DELUXE_BOX_W_5_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_W, 5, ItemData.ADVANCED_STEP, 793);
+    public static final Trick DELUXE_BOX_W_6_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_W, 6, ItemData.MAGIC_BOX, 136);
     public static final Trick DELUXE_BOX_W_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_W, 10, ItemData.MAGIC_BOX, 944);
     public static final Trick DELUXE_BOX_W_SAME2_52 = new Trick(TrickType.SAME2_52, ItemData.DELUXE_BOX_W, 2, ItemData.MAGIC_BOX, 152);
     public static final Trick DELUXE_BOX_W_1_EXTREME_500K = new Trick(TrickType.EXTREME_500K, ItemData.DELUXE_BOX_W, 1, ItemData.ADVANCED_STEP, 533);
@@ -1174,6 +1242,9 @@ public class TrickData {
     public static final Trick DELUXE_BOX_F_20_SAME9 = new Trick(TrickType.SAME9, ItemData.DELUXE_BOX_F, 20, ItemData.ADVANCED_STEP, 1138);
     public static final Trick DELUXE_BOX_F_20_SAME10 = new Trick(TrickType.SAME10, ItemData.DELUXE_BOX_F, 20, ItemData.MAGIC_BOX, 219);
     public static final Trick DELUXE_BOX_F_3_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_F, 3, ItemData.ADVANCED_STEP, 233);
+    public static final Trick DELUXE_BOX_F_4_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_F, 4, ItemData.ADVANCED_STEP, 444);
+    public static final Trick DELUXE_BOX_F_5_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_F, 5, ItemData.ADVANCED_STEP, 793);
+    public static final Trick DELUXE_BOX_F_6_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_F, 6, ItemData.MAGIC_BOX, 136);
     public static final Trick DELUXE_BOX_F_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_F, 10, ItemData.MAGIC_BOX, 944);
     public static final Trick DELUXE_BOX_F_SAME2_52 = new Trick(TrickType.SAME2_52, ItemData.DELUXE_BOX_F, 2, ItemData.MAGIC_BOX, 152);
     public static final Trick DELUXE_BOX_F_1_EXTREME_500K = new Trick(TrickType.EXTREME_500K, ItemData.DELUXE_BOX_F, 1, ItemData.ADVANCED_STEP, 533);
@@ -1209,6 +1280,9 @@ public class TrickData {
     public static final Trick DELUXE_BOX_O_20_SAME9 = new Trick(TrickType.SAME9, ItemData.DELUXE_BOX_O, 20, ItemData.ADVANCED_STEP, 1138);
     public static final Trick DELUXE_BOX_O_20_SAME10 = new Trick(TrickType.SAME10, ItemData.DELUXE_BOX_O, 20, ItemData.MAGIC_BOX, 219);
     public static final Trick DELUXE_BOX_O_3_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_O, 3, ItemData.ADVANCED_STEP, 233);
+    public static final Trick DELUXE_BOX_O_4_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_O, 4, ItemData.ADVANCED_STEP, 444);
+    public static final Trick DELUXE_BOX_O_5_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_O, 5, ItemData.ADVANCED_STEP, 793);
+    public static final Trick DELUXE_BOX_O_6_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_O, 6, ItemData.MAGIC_BOX, 136);
     public static final Trick DELUXE_BOX_O_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_O, 10, ItemData.MAGIC_BOX, 944);
     public static final Trick DELUXE_BOX_O_SAME2_52 = new Trick(TrickType.SAME2_52, ItemData.DELUXE_BOX_O, 2, ItemData.MAGIC_BOX, 152);
     public static final Trick DELUXE_BOX_O_1_EXTREME_500K = new Trick(TrickType.EXTREME_500K, ItemData.DELUXE_BOX_O, 1, ItemData.ADVANCED_STEP, 533);
@@ -1244,6 +1318,9 @@ public class TrickData {
     public static final Trick DELUXE_BOX_T_20_SAME9 = new Trick(TrickType.SAME9, ItemData.DELUXE_BOX_T, 20, ItemData.ADVANCED_STEP, 1138);
     public static final Trick DELUXE_BOX_T_20_SAME10 = new Trick(TrickType.SAME10, ItemData.DELUXE_BOX_T, 20, ItemData.MAGIC_BOX, 219);
     public static final Trick DELUXE_BOX_T_3_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_T, 3, ItemData.ADVANCED_STEP, 233);
+    public static final Trick DELUXE_BOX_T_4_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_T, 4, ItemData.ADVANCED_STEP, 444);
+    public static final Trick DELUXE_BOX_T_5_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_T, 5, ItemData.ADVANCED_STEP, 793);
+    public static final Trick DELUXE_BOX_T_6_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_T, 6, ItemData.MAGIC_BOX, 136);
     public static final Trick DELUXE_BOX_T_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_T, 10, ItemData.MAGIC_BOX, 944);
     public static final Trick DELUXE_BOX_T_SAME2_52 = new Trick(TrickType.SAME2_52, ItemData.DELUXE_BOX_T, 2, ItemData.MAGIC_BOX, 152);
     public static final Trick DELUXE_BOX_T_1_EXTREME_500K = new Trick(TrickType.EXTREME_500K, ItemData.DELUXE_BOX_T, 1, ItemData.ADVANCED_STEP, 533);
@@ -1279,6 +1356,9 @@ public class TrickData {
     public static final Trick DELUXE_BOX_N_20_SAME9 = new Trick(TrickType.SAME9, ItemData.DELUXE_BOX_N, 20, ItemData.ADVANCED_STEP, 1138);
     public static final Trick DELUXE_BOX_N_20_SAME10 = new Trick(TrickType.SAME10, ItemData.DELUXE_BOX_N, 20, ItemData.MAGIC_BOX, 219);
     public static final Trick DELUXE_BOX_N_3_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_N, 3, ItemData.ADVANCED_STEP, 233);
+    public static final Trick DELUXE_BOX_N_4_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_N, 4, ItemData.ADVANCED_STEP, 444);
+    public static final Trick DELUXE_BOX_N_5_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_N, 5, ItemData.ADVANCED_STEP, 793);
+    public static final Trick DELUXE_BOX_N_6_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_N, 6, ItemData.MAGIC_BOX, 136);
     public static final Trick DELUXE_BOX_N_052 = new Trick(TrickType.NONE_52, ItemData.DELUXE_BOX_N, 10, ItemData.MAGIC_BOX, 944);
     public static final Trick DELUXE_BOX_N_SAME2_52 = new Trick(TrickType.SAME2_52, ItemData.DELUXE_BOX_N, 2, ItemData.MAGIC_BOX, 152);
     public static final Trick DELUXE_BOX_N_1_EXTREME_500K = new Trick(TrickType.EXTREME_500K, ItemData.DELUXE_BOX_N, 1, ItemData.ADVANCED_STEP, 533);
@@ -1313,6 +1393,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_20_NO_10K, 229));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_30_NO_10K, 200));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_50_NO_10K, 159));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_100_NO_10K, 104));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_DISORDER_123, 232));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_DISORDER_1234, 181));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_DISORDER_222_33_15, 170));
@@ -1324,6 +1405,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_SAME7, 62));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_OOE, 175));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_20_OOE, 111));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_100_OOE, 47));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_20_SAME7_BELOW, 222));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_20_SAME8, 165));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_20_SAME9, 116));
@@ -1338,6 +1420,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_M_EXTREME, 124));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_M_OOE, 174));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_M_20_OOE, 127));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_M_100_OOE, 58));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_M_DIFF_3, 260));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_M_DIFF_4, 152));
 
@@ -1352,6 +1435,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_20_NO_10K, 227));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_30_NO_10K, 197));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_50_NO_10K, 155));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_100_NO_10K, 98));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_DISORDER_123, 231));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_DISORDER_1234, 181));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_DISORDER_222_33_15, 169));
@@ -1363,6 +1447,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_SAME7, 62));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_OOE, 174));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_20_OOE, 111));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_100_OOE, 46));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_20_SAME7_BELOW, 222));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_20_SAME8, 165));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_2_20_SAME9, 116));
@@ -1384,6 +1469,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_20_NO_10K, 229));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_30_NO_10K, 200));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_50_NO_10K, 159));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_100_NO_10K, 104));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_DISORDER_123, 232));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_DISORDER_1234, 181));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_DISORDER_222_33_15, 170));
@@ -1395,6 +1481,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_SAME7, 62));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_OOE, 175));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_20_OOE, 111));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_100_OOE, 47));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_20_SAME7_BELOW, 222));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_20_SAME8, 165));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_C_20_SAME9, 116));
@@ -1416,6 +1503,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_20_NO_10K, 229));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_30_NO_10K, 200));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_50_NO_10K, 159));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_100_NO_10K, 104));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_DISORDER_123, 232));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_DISORDER_1234, 181));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_DISORDER_222_33_15, 170));
@@ -1427,6 +1515,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_SAME7, 62));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_OOE, 175));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_20_OOE, 111));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_100_OOE, 47));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_20_SAME7_BELOW, 222));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_20_SAME8, 165));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_S_20_SAME9, 116));
@@ -1448,6 +1537,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_20_NO_10K, 229));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_30_NO_10K, 200));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_50_NO_10K, 159));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_100_NO_10K, 104));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_DISORDER_123, 232));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_DISORDER_1234, 181));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_DISORDER_222_33_15, 170));
@@ -1459,6 +1549,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_SAME7, 62));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_OOE, 175));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_20_OOE, 111));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_100_OOE, 47));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_20_SAME7_BELOW, 222));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_20_SAME8, 165));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_P_20_SAME9, 116));
@@ -1480,6 +1571,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_20_NO_10K, 229));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_30_NO_10K, 200));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_50_NO_10K, 159));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_100_NO_10K, 104));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_DISORDER_123, 232));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_DISORDER_1234, 181));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_DISORDER_222_33_15, 170));
@@ -1491,6 +1583,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_SAME7, 62));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_OOE, 175));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_20_OOE, 111));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_100_OOE, 47));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_20_SAME7_BELOW, 222));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_20_SAME8, 165));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_W_20_SAME9, 116));
@@ -1512,6 +1605,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_20_NO_10K, 229));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_30_NO_10K, 200));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_50_NO_10K, 159));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_100_NO_10K, 104));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_DISORDER_123, 232));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_DISORDER_1234, 181));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_DISORDER_222_33_15, 170));
@@ -1523,6 +1617,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_SAME7, 62));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_OOE, 175));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_20_OOE, 111));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_100_OOE, 47));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_20_SAME7_BELOW, 222));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_20_SAME8, 165));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_O_20_SAME9, 116));
@@ -1544,6 +1639,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_20_NO_10K, 229));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_30_NO_10K, 200));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_50_NO_10K, 159));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_100_NO_10K, 104));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_DISORDER_123, 232));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_DISORDER_1234, 181));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_DISORDER_222_33_15, 170));
@@ -1555,6 +1651,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_SAME7, 62));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_OOE, 175));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_20_OOE, 111));
+        trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_100_OOE, 47));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_20_SAME7_BELOW, 222));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_20_SAME8, 165));
         trickSampler.addModel(new SampleModel<>(BASIC_BOX_N_20_SAME9, 116));
@@ -1582,6 +1679,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_SAME7, 72));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_OOE, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_20_OOE, 98));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_100_OOE, 34));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_20_SAME7_BELOW, 174));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_20_SAME8, 173));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_20_SAME9, 137));
@@ -1591,9 +1689,12 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_1_EXTREME, 162));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_EXTREME, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_EXTREME_2, 65));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_100_EXTREME_01, 93));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_100_EXTREME_3, 85));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_20_NO_100K, 188));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_30_NO_100K, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_50_NO_100K, 115));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_100_NO_100K, 61));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_DIFF3, 249));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_DIFF3_10K, 222));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_DIFF3_10K_WOM, 202));
@@ -1619,6 +1720,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_SAME7, 61));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_OOE, 150));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_20_OOE, 85));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_100_OOE, 29));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_20_SAME7_BELOW, 186));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_20_SAME8, 157));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_20_SAME9, 118));
@@ -1628,9 +1730,12 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_1_EXTREME, 162));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_EXTREME, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_EXTREME_2, 65));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_100_EXTREME_01, 93));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_100_EXTREME_3, 85));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_20_NO_100K, 188));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_30_NO_100K, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_50_NO_100K, 115));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_100_NO_100K, 61));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_DIFF3, 254));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_DIFF3_10K, 213));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_2_DIFF3_10K_WOM, 191));
@@ -1657,6 +1762,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_SAME7, 72));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_OOE, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_20_OOE, 98));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_100_OOE, 34));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_20_SAME7_BELOW, 174));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_20_SAME8, 173));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_20_SAME9, 137));
@@ -1666,9 +1772,12 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_1_EXTREME, 162));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_EXTREME, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_EXTREME_2, 65));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_100_EXTREME_01, 93));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_100_EXTREME_3, 85));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_20_NO_100K, 188));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_30_NO_100K, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_50_NO_100K, 115));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_100_NO_100K, 61));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_DIFF3, 249));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_DIFF3_10K, 222));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_C_DIFF3_10K_WOM, 202));
@@ -1690,8 +1799,12 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_M_SAME7, 61));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_M_OOE, 152));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_M_20_OOE, 105));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_M_100_OOE, 37));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_M_ALL10K, 187));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_M_EXTREME, 128));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_M_100_EXTREME_01, 116));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_M_100_EXTREME_3, 51));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_M_100_NO_100K, 89));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_M_DIFF3, 250));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_M_DIFF3_10K, 234));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_M_DIFF3_VALUE, 81));
@@ -1713,6 +1826,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_SAME7, 72));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_OOE, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_20_OOE, 98));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_100_OOE, 34));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_20_SAME7_BELOW, 174));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_20_SAME8, 173));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_20_SAME9, 137));
@@ -1722,9 +1836,12 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_1_EXTREME, 162));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_EXTREME, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_EXTREME_2, 65));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_100_EXTREME_01, 93));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_100_EXTREME_3, 85));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_20_NO_100K, 188));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_30_NO_100K, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_50_NO_100K, 115));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_100_NO_100K, 61));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_DIFF3, 249));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_DIFF3_10K, 222));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_S_DIFF3_10K_WOM, 202));
@@ -1751,6 +1868,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_SAME7, 72));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_OOE, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_20_OOE, 98));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_100_OOE, 34));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_20_SAME7_BELOW, 174));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_20_SAME8, 173));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_20_SAME9, 137));
@@ -1760,9 +1878,12 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_1_EXTREME, 162));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_EXTREME, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_EXTREME_2, 65));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_100_EXTREME_01, 93));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_100_EXTREME_3, 85));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_20_NO_100K, 188));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_30_NO_100K, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_50_NO_100K, 115));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_100_NO_100K, 61));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_DIFF3, 249));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_DIFF3_10K, 222));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_P_DIFF3_10K_WOM, 202));
@@ -1789,6 +1910,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_SAME7, 72));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_OOE, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_20_OOE, 98));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_100_OOE, 34));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_20_SAME7_BELOW, 174));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_20_SAME8, 173));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_20_SAME9, 137));
@@ -1798,9 +1920,12 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_1_EXTREME, 162));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_EXTREME, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_EXTREME_2, 65));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_100_EXTREME_01, 93));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_100_EXTREME_3, 85));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_20_NO_100K, 188));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_30_NO_100K, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_50_NO_100K, 115));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_100_NO_100K, 61));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_DIFF3, 249));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_DIFF3_10K, 222));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_W_DIFF3_10K_WOM, 202));
@@ -1827,6 +1952,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_SAME7, 72));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_OOE, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_20_OOE, 98));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_100_OOE, 34));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_20_SAME7_BELOW, 174));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_20_SAME8, 173));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_20_SAME9, 137));
@@ -1836,9 +1962,12 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_1_EXTREME, 162));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_EXTREME, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_EXTREME_2, 65));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_100_EXTREME_01, 93));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_100_EXTREME_3, 85));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_20_NO_100K, 188));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_30_NO_100K, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_50_NO_100K, 115));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_100_NO_100K, 61));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_DIFF3, 249));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_DIFF3_10K, 222));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_O_DIFF3_10K_WOM, 202));
@@ -1865,6 +1994,7 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_SAME7, 72));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_OOE, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_20_OOE, 98));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_100_OOE, 34));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_20_SAME7_BELOW, 174));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_20_SAME8, 173));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_20_SAME9, 137));
@@ -1874,9 +2004,12 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_1_EXTREME, 162));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_EXTREME, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_EXTREME_2, 65));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_100_EXTREME_01, 93));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_100_EXTREME_3, 85));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_20_NO_100K, 188));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_30_NO_100K, 158));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_50_NO_100K, 115));
+        trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_100_NO_100K, 61));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_DIFF3, 249));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_DIFF3_10K, 222));
         trickSampler.addModel(new SampleModel<>(REGULAR_BOX_N_DIFF3_10K_WOM, 202));
@@ -2286,6 +2419,9 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_20_SAME9, 130));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_20_SAME10, 105));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_3_052, 185));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_4_052, 165));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_5_052, 144));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_6_052, 123));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_052, 62));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_SAME2_52, 119));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_1_EXTREME_500K, 158));
@@ -2321,6 +2457,9 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_2_20_SAME9, 130));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_2_20_SAME10, 105));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_2_3_082, 185));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_2_4_082, 165));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_2_5_082, 144));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_2_6_082, 123));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_2_082, 62));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_2_SAME2_82, 94));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_2_1_EXTREME_500K, 158));
@@ -2356,6 +2495,9 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_S_20_SAME9, 130));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_S_20_SAME10, 105));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_S_3_052, 185));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_S_4_052, 165));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_S_5_052, 144));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_S_6_052, 123));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_S_052, 62));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_S_SAME2_52, 119));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_S_1_EXTREME_500K, 158));
@@ -2391,6 +2533,9 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_P_20_SAME9, 130));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_P_20_SAME10, 105));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_P_3_052, 185));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_P_4_052, 165));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_P_5_052, 144));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_P_6_052, 123));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_P_052, 62));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_P_SAME2_52, 119));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_P_1_EXTREME_500K, 158));
@@ -2426,6 +2571,9 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_W_20_SAME9, 130));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_W_20_SAME10, 105));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_W_3_052, 185));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_W_4_052, 165));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_W_5_052, 144));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_W_6_052, 123));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_W_052, 62));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_W_SAME2_52, 119));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_W_1_EXTREME_500K, 158));
@@ -2461,6 +2609,9 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_F_20_SAME9, 130));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_F_20_SAME10, 105));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_F_3_052, 185));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_F_4_052, 165));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_F_5_052, 144));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_F_6_052, 123));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_F_052, 62));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_F_SAME2_52, 119));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_F_1_EXTREME_500K, 158));
@@ -2496,6 +2647,9 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_O_20_SAME9, 130));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_O_20_SAME10, 105));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_O_3_052, 185));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_O_4_052, 165));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_O_5_052, 144));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_O_6_052, 123));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_O_052, 62));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_O_SAME2_52, 119));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_O_1_EXTREME_500K, 158));
@@ -2531,6 +2685,9 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_T_20_SAME9, 130));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_T_20_SAME10, 105));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_T_3_052, 185));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_T_4_052, 165));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_T_5_052, 144));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_T_6_052, 123));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_T_052, 62));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_T_SAME2_52, 119));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_T_1_EXTREME_500K, 158));
@@ -2566,6 +2723,9 @@ public class TrickData {
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_N_20_SAME9, 130));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_N_20_SAME10, 105));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_N_3_052, 185));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_N_4_052, 165));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_N_5_052, 144));
+        trickSampler.addModel(new SampleModel<>(DELUXE_BOX_N_6_052, 123));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_N_052, 62));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_N_SAME2_52, 119));
         trickSampler.addModel(new SampleModel<>(DELUXE_BOX_N_1_EXTREME_500K, 158));
