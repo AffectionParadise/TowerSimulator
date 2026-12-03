@@ -10,6 +10,7 @@ import net.doge.entity.Transaction;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.button.GButton;
 import net.doge.ui.widget.color.GColor;
+import net.doge.ui.widget.dialog.base.GDialog;
 import net.doge.ui.widget.label.GLabel;
 import net.doge.ui.widget.panel.GPanel;
 import net.doge.ui.widget.slider.GSlider;

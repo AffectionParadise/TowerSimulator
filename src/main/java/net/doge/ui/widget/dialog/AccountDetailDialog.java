@@ -7,6 +7,7 @@ import net.doge.data.storage.DataStorage;
 import net.doge.entity.Account;
 import net.doge.entity.Noble;
 import net.doge.ui.TowerUI;
+import net.doge.ui.widget.dialog.base.GDialog;
 import net.doge.ui.widget.label.GLabel;
 import net.doge.ui.widget.panel.GPanel;
 import net.doge.ui.widget.progressbar.GProgressBar;

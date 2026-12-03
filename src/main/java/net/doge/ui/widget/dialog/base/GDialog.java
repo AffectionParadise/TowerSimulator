@@ -1,4 +1,4 @@
-package net.doge.ui.widget.dialog;
+package net.doge.ui.widget.dialog.base;
 
 import lombok.Getter;
 import net.doge.constant.IconKey;
@@ -20,7 +20,7 @@ public class GDialog<E> extends JDialog {
 
     protected TowerUI ui;
     protected DefaultListModel<E> listModel = new DefaultListModel<>();
-    protected GList<E> list = new GList<>(listModel);
+    public GList<E> list = new GList<>(listModel);
     protected GScroller scroller = new GScroller(list);
 
     protected GPanel cellPanel = new GPanel(new BorderLayout());
@@ -47,7 +47,7 @@ public class GDialog<E> extends JDialog {
         list.setCellRenderer(createCellRenderer());
         add(scroller, BorderLayout.CENTER);
 
-        setSize(1200, 800);
+        setSize(1250, 800);
         setResizable(false);
         setLocationRelativeTo(null);
 

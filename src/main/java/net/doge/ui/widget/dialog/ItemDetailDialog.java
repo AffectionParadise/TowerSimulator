@@ -5,6 +5,7 @@ import net.doge.entity.Item;
 import net.doge.entity.ItemProbabilityModel;
 import net.doge.entity.Sampler;
 import net.doge.ui.TowerUI;
+import net.doge.ui.widget.dialog.base.GDialog;
 import net.doge.ui.widget.label.GLabel;
 import net.doge.ui.widget.panel.GPanel;
 import net.doge.util.IconUtil;

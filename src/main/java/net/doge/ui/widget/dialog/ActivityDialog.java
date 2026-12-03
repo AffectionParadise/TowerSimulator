@@ -1,6 +1,7 @@
 package net.doge.ui.widget.dialog;
 
 import net.doge.ui.TowerUI;
+import net.doge.ui.widget.dialog.base.GDialog;
 import net.doge.ui.widget.label.GLabel;
 import net.doge.ui.widget.panel.*;
 import net.doge.ui.widget.tabbedpane.GTabbedPane;

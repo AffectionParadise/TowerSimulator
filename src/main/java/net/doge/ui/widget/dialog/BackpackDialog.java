@@ -5,6 +5,7 @@ import net.doge.data.TowerData;
 import net.doge.data.storage.BackpackStorage;
 import net.doge.entity.Item;
 import net.doge.ui.TowerUI;
+import net.doge.ui.widget.dialog.base.GDialog;
 
 import javax.swing.*;
 import java.awt.*;

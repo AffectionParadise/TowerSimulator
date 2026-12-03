@@ -8,6 +8,7 @@ import net.doge.data.storage.GiftRecordStorage;
 import net.doge.entity.*;
 import net.doge.ui.TowerUI;
 import net.doge.ui.widget.color.GColor;
+import net.doge.ui.widget.dialog.base.GDialog;
 import net.doge.util.MapUtil;
 
 import javax.swing.*;

@@ -2,6 +2,7 @@ package net.doge.ui.widget.dialog;
 
 import net.doge.entity.*;
 import net.doge.ui.TowerUI;
+import net.doge.ui.widget.dialog.base.GDialog;
 
 import javax.swing.*;
 import java.awt.*;
