@@ -11,6 +11,9 @@ import lombok.Getter;
 public enum TrickType {
     // 一雨一诺
     A_1P1("一雨一诺"),
+    // 一倾城一 6/3 或 9/3
+    A_CITY_63("一倾城一 6/3"),
+    A_CITY_93("一倾城一 9/3"),
     // 一河一港
     D_1P1("一河一港"),
     // 双胞胎

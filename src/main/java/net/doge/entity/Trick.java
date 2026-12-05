@@ -68,18 +68,24 @@ public class Trick {
         if (accepted) return false;
         Item itemPresented = record.getItemPresented();
         int numPresented = record.getNumPresented();
-        if (!itemPresented.equals(itemExpected) || numPresented != numExpected) return false;
+        if (!itemPresented.equals(itemExpected) || numPresented != numExpected || isChoice() && !isItemChosen())
+            return false;
         openedCount++;
         List<GiftResult> results = record.getResults();
         boolean accepted = false;
         switch (type) {
             // 全屏雨诺
             case A_1P1:
-                accepted = hasGift(results, ItemData.AB1_GIFT, ItemData.AB3_GIFT);
+                accepted = hasSubGiftSequence(results, ItemData.AB1_GIFT, ItemData.AB3_GIFT);
+                break;
+            // 全屏倾城+63/93
+            case A_CITY_63:
+            case A_CITY_93:
+                accepted = hasCityAndSpecial(results);
                 break;
             // 辉煌河港
             case D_1P1:
-                accepted = hasGift(results, ItemData.DB2_GIFT, ItemData.DB4_GIFT);
+                accepted = hasSubGiftSequence(results, ItemData.DB2_GIFT, ItemData.DB4_GIFT);
                 break;
             // 双胞胎
             case SAME2:
@@ -87,23 +93,23 @@ public class Trick {
                 break;
             // 112 无序
             case DISORDER_112:
-                accepted = isDisorder(results, Arrays.asList(1L, 1L, 2L));
+                accepted = isNumSequence(results, Arrays.asList(1L, 1L, 2L));
                 break;
             // 123 无序
             case DISORDER_123:
-                accepted = isDisorder(results, Arrays.asList(1L, 2L, 3L));
+                accepted = isNumSequence(results, Arrays.asList(1L, 2L, 3L));
                 break;
             // 1234 无序
             case DISORDER_1234:
-                accepted = isDisorder(results, Arrays.asList(1L, 2L, 3L, 4L));
+                accepted = isNumSequence(results, Arrays.asList(1L, 2L, 3L, 4L));
                 break;
             // 222/33/15
             case DISORDER_222_33_15:
-                accepted = isDisorder(results, Arrays.asList(2L, 2L, 2L)) || isDisorder(results, Arrays.asList(3L, 3L)) || isDisorder(results, Arrays.asList(1L, 5L));
+                accepted = isNumSequence(results, Arrays.asList(2L, 2L, 2L)) || isNumSequence(results, Arrays.asList(3L, 3L)) || isNumSequence(results, Arrays.asList(1L, 5L));
                 break;
             // 222/33/15 含碎片
             case DISORDER_222_33_15_WF:
-                accepted = (isDisorder(results, Arrays.asList(2L, 2L, 2L)) || isDisorder(results, Arrays.asList(3L, 3L)) || isDisorder(results, Arrays.asList(1L, 5L))) && isWithFragment(results);
+                accepted = (isNumSequence(results, Arrays.asList(2L, 2L, 2L)) || isNumSequence(results, Arrays.asList(3L, 3L)) || isNumSequence(results, Arrays.asList(1L, 5L))) && isWithFragment(results);
                 break;
             // 3 胞胎
             case SAME3:
@@ -123,7 +129,7 @@ public class Trick {
                 break;
             // 111 无序
             case SUB_111:
-                accepted = isSub(results, Arrays.asList(1L, 1L, 1L));
+                accepted = hasSubNumSequence(results, Arrays.asList(1L, 1L, 1L));
                 break;
             // 5 胞胎及以上
             case SAME5:
@@ -322,17 +328,34 @@ public class Trick {
         return itemChosen != null;
     }
 
-    // 判断是否同时包含指定礼物
-    private boolean hasGift(List<GiftResult> results, Item... items) {
-        Set<Item> set = new HashSet<>();
-        for (GiftResult result : results) set.add(result.getItem());
+    // 是否包含指定礼物序列(无序)
+    private boolean hasSubGiftSequence(List<GiftResult> results, Item... items) {
+        Map<Item, Integer> freqMap = new HashMap<>();
+        // 统计每种礼物出现次数
+        for (GiftResult result : results) freqMap.merge(result.getItem(), 1, Integer::sum);
+        // 消耗子序列中礼物次数
         for (Item item : items) {
-            if (!set.contains(item)) return false;
+            Integer count = freqMap.getOrDefault(item, 0);
+            if (count == 0) return false;
+            freqMap.put(item, count - 1);
         }
         return true;
     }
 
-    // 判断是否为 n 胞胎及以上
+    // 是否为倾城+63/93
+    private boolean hasCityAndSpecial(List<GiftResult> results) {
+        long cityCount = 0;
+        long specialCount = 0;
+        for (GiftResult result : results) {
+            Item item = result.getItem();
+            if (item.equals(ItemData.AB2_GIFT)) cityCount += result.getNum();
+            else if (!item.isBoxRegular()) specialCount += result.getNum();
+            else return false;
+        }
+        return cityCount == 1 && specialCount == 1;
+    }
+
+    // 是否为 n 胞胎及以上
     private boolean isSameN(List<GiftResult> results, int n) {
         for (GiftResult result : results) {
             if (result.getNum() >= n) return true;
@@ -340,7 +363,7 @@ public class Trick {
         return false;
     }
 
-    // 判断是否全为 n 胞胎及以下
+    // 是否全为 n 胞胎及以下
     private boolean isSameNBelow(List<GiftResult> results, int n) {
         for (GiftResult result : results) {
             if (result.getNum() > n) return false;
@@ -348,7 +371,7 @@ public class Trick {
         return true;
     }
 
-    // 判断是否含碎片
+    // 是否含碎片
     private boolean isWithFragment(List<GiftResult> results) {
         for (GiftResult result : results) {
             if (result.getItem().isFragment()) return true;
@@ -356,8 +379,8 @@ public class Trick {
         return false;
     }
 
-    // 判断是否为某个数字序列(无序)
-    private boolean isDisorder(List<GiftResult> results, List<Long> numsExpected) {
+    // 是否为某个数字序列(无序)
+    private boolean isNumSequence(List<GiftResult> results, List<Long> numsExpected) {
         List<Long> nums = new LinkedList<>();
         for (GiftResult result : results) nums.add(result.getNum());
         Collections.sort(nums);
@@ -365,7 +388,7 @@ public class Trick {
         return nums.equals(numsExpected);
     }
 
-    // 判断是否不含某个数字
+    // 是否不含某个数字
     private boolean isNone(List<GiftResult> results, int n) {
         for (GiftResult result : results) {
             if (result.getNum() == n) return false;
@@ -373,13 +396,13 @@ public class Trick {
         return true;
     }
 
-    // 判断是否含某个数字序列(无序)
-    private boolean isSub(List<GiftResult> results, List<Long> numsExpected) {
-        HashMap<Long, Integer> freqMap = new HashMap<>();
+    // 是否含某个数字序列(无序)
+    private boolean hasSubNumSequence(List<GiftResult> results, List<Long> numsExpected) {
+        Map<Long, Integer> freqMap = new HashMap<>();
         // 统计每个数字出现次数
         for (GiftResult result : results) {
             long num = result.getNum();
-            freqMap.put(num, freqMap.getOrDefault(num, 0) + 1);
+            freqMap.merge(num, 1, Integer::sum);
         }
         // 消耗子序列中数字次数
         for (Long num : numsExpected) {
@@ -390,7 +413,7 @@ public class Trick {
         return true;
     }
 
-    // 判断是否为单/双
+    // 是否为单/双
     private boolean isOOE(List<GiftResult> results, int mod) {
         for (GiftResult result : results) {
             if (result.getNum() % 2 != mod) return false;
@@ -398,7 +421,7 @@ public class Trick {
         return true;
     }
 
-    // 判断是否含隐藏
+    // 是否含隐藏
     private boolean isWithMystery(List<GiftResult> results) {
         for (GiftResult result : results) {
             if (result.getItem().isMysterious()) return true;
@@ -406,7 +429,7 @@ public class Trick {
         return false;
     }
 
-    // 判断是否为全为某个相同价值
+    // 是否为全为某个相同价值
     private boolean isAllValue(List<GiftResult> results, int value) {
         for (GiftResult result : results) {
             if (result.getItem().getValue() != value) return false;
@@ -422,7 +445,7 @@ public class Trick {
         return true;
     }
 
-    // 判断是否全部 6/3 5/2 8/2
+    // 是否全部 6/3 5/2 8/2
     private boolean isAllNotBoxRegular(List<GiftResult> results) {
         for (GiftResult result : results) {
             if (result.getItem().isBoxRegular()) return false;
@@ -430,7 +453,7 @@ public class Trick {
         return true;
     }
 
-    // 判断是否没爆指定价值礼物
+    // 是否没爆指定价值礼物
     private boolean notExtreme(List<GiftResult> results, int value) {
         for (GiftResult result : results) {
             if (result.getItem().getValue() == value) return false;
@@ -438,7 +461,7 @@ public class Trick {
         return true;
     }
 
-    // 判断是否最多爆指定数量指定价值礼物
+    // 是否最多爆指定数量指定价值礼物
     private boolean atMostExtreme(List<GiftResult> results, int value, int maxNum) {
         long num = 0;
         for (GiftResult result : results) {
@@ -447,7 +470,7 @@ public class Trick {
         return num <= maxNum;
     }
 
-    // 判断是否至少爆指定数量指定价值礼物
+    // 是否至少爆指定数量指定价值礼物
     private boolean atLeastExtreme(List<GiftResult> results, int value, int minNum) {
         long num = 0;
         for (GiftResult result : results) {
@@ -456,14 +479,14 @@ public class Trick {
         return num >= minNum;
     }
 
-    // 判断是否不同价值
+    // 是否不同价值
     private boolean isDiffValue(List<GiftResult> results) {
         List<Integer> values = new LinkedList<>();
         for (GiftResult result : results) values.add(result.getItem().getValue());
         return values.size() == new HashSet<>(values).size();
     }
 
-    // 判断是否多爆
+    // 是否多爆
     private boolean isPacked(List<GiftResult> results, int numPresented) {
         long num = 0;
         for (GiftResult result : results) num += result.getNum();
