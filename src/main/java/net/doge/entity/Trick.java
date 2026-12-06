@@ -283,6 +283,8 @@ public class Trick {
             case SPECIAL_93:
             case SPECIAL_52:
             case SPECIAL_82:
+            case ALL_52:
+            case ALL_82:
                 accepted = isAllNotBoxRegular(results);
                 break;
             // 双胞胎 63/93/52/82
