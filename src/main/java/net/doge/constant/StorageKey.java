@@ -95,6 +95,7 @@ public enum StorageKey {
     ADVANCED_BOX_O_NUM("AdvancedBoxONum"),
     ADVANCED_BOX_T_NUM("AdvancedBoxTNum"),
     ADVANCED_BOX_N_NUM("AdvancedBoxNNum"),
+    ADVANCED_BOX_I_NUM("AdvancedBoxINum"),
     // 辉煌数量
     DELUXE_BOX_NUM("DeluxeBoxNum"),
     DELUXE_BOX_2_NUM("DeluxeBox2Num"),
@@ -105,6 +106,7 @@ public enum StorageKey {
     DELUXE_BOX_O_NUM("DeluxeBoxONum"),
     DELUXE_BOX_T_NUM("DeluxeBoxTNum"),
     DELUXE_BOX_N_NUM("DeluxeBoxNNum"),
+    DELUXE_BOX_I_NUM("DeluxeBoxINum"),
     // 1m 数量
     ADVANCED_GIFT_NUM("AdvancedGiftNum"),
     ADVANCED_GIFT_21_NUM("AdvancedGift21Num"),
@@ -241,6 +243,7 @@ public enum StorageKey {
     AB3_GIFT_NUM("AB3GiftNum"),
     ABF4_GIFT_NUM("ABF4GiftNum"),
     ABT4_GIFT_NUM("ABT4GiftNum"),
+    ABI4_GIFT_NUM("ABI4GiftNum"),
     AB5_GIFT_NUM("AB5GiftNum"),
     AB25_GIFT_NUM("AB25GiftNum"),
     ABC5_GIFT_NUM("ABC5GiftNum"),
@@ -251,6 +254,7 @@ public enum StorageKey {
     ABO5_GIFT_NUM("ABO5GiftNum"),
     ABT5_GIFT_NUM("ABT5GiftNum"),
     ABN5_GIFT_NUM("ABN5GiftNum"),
+    ABI5_GIFT_NUM("ABI5GiftNum"),
     AB6_GIFT_NUM("AB6GiftNum"),
     AB26_GIFT_NUM("AB26GiftNum"),
     ABM6_GIFT_NUM("ABM6GiftNum"),
